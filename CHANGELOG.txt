@@ -6,6 +6,9 @@ V4.0.033 (ZZ033)
 * Numerous small adjustments to POIs and bug fixes.
 * Replaced the zztong_skyscraper_01 eyesore with something nicer.
 * Added zztong_office_building_04.
+* Added zztong_shop_xs_20.
+* Added zztong_shop_xs_21.
+* Added zztong_shop_xs_22.
 * zztong_campground_01 correct to be Tier 1 (not Tier 0).
 
 V3.0.032 (ZZ032)
