@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<prefab>
+  <property name="CopyAirBlocks" value="True" />
+  <property name="ExcludeDistantPOIMesh" value="False" />
+  <property name="ExcludePOICulling" value="False" />
+  <property name="DistantPOIYOffset" value="0" />
+  <property name="DifficultyTier" value="0" />
+  <property name="ShowQuestClearCount" value="1" />
+  <property name="TraderArea" value="False" />
+  <property name="YOffset" value="-1" />
+  <property name="PrefabSize" value="25, 9, 25" />
+  <property name="RotationToFaceNorth" value="2" />
+  <property name="Zoning" value="none" />
+  <property name="SleeperVolumeSize" value="5, 7, 8" />
+  <property name="SleeperVolumeStart" value="10, 1, 9" />
+  <property name="SleeperVolumeGroupId" value="0" />
+  <property name="SleeperVolumeGroup" value="GroupGenericZombie,2,3" />
+  <property name="SleeperIsLootVolume" value="False" />
+  <property name="SleeperIsQuestExclude" value="True" />
+  <property name="SleeperVolumeFlags" value="2" />
+  <property name="SleeperVolumeTriggeredBy" value=" " />
+  <property name="POIMarkerPartRotations" value="2,2" />
+  <property name="POIMarkerPartToSpawn" value="part_driveway_rural_01,part_driveway_rural_01" />
+  <property name="POIMarkerType" value="PartSpawn,PartSpawn" />
+  <property name="POIMarkerTags" value="#" />
+  <property name="POIMarkerGroup" value="driveway1,driveway2" />
+  <property name="POIMarkerStart" value="2, 0, -3#17, 0, -3" />
+  <property name="POIMarkerSize" value="6, 13, 3#6, 13, 3" />
+  <property name="EditorGroups" value="rural" />
+  <property name="Tags" value="rural" />
+  <property name="AllowDecorations" value="True" />
+  <property name="POIMarkerPartSpawnChance" value="1,1" />
+  <property name="DuplicateRepeatDistance" value="4000" />
+  <property class="IndexedBlockOffsets">
+    <property class="challenge_steel">
+      <property name="0" value="9, 1, 7" />
+    </property>
+    <property class="POILight">
+      <property name="0" value="13, 4, 15" />
+      <property name="1" value="13, 3, 16" />
+      <property name="2" value="12, 4, 18" />
+    </property>
+    <property class="challenge_sinks">
+      <property name="0" value="14, 2, 12" />
+      <property name="1" value="14, 1, 14" />
+      <property name="2" value="14, 1, 15" />
+      <property name="3" value="12, 6, 18" />
+    </property>
+    <property class="TraderOnOff">
+      <property name="0" value="12, 5, 16" />
+      <property name="1" value="13, 1, 17" />
+    </property>
+    <property class="challenge_polymers">
+      <property name="0" value="15, 1, 18" />
+    </property>
+  </property>
+  <property class="Stats">
+    <property name="LightsVolume" value="28.70904" />
+    <property name="TotalVertices" value="73338" />
+    <property name="TotalTriangles" value="33693" />
+    <property class="BlockEntities">
+      <property name="Vertices" value="54881" />
+      <property name="Triangles" value="21561" />
+    </property>
+    <property class="ChunkMeshes0">
+      <property name="Vertices" value="17009" />
+      <property name="Triangles" value="9620" />
+    </property>
+    <property class="ChunkMeshes1">
+      <property name="Vertices" value="0" />
+      <property name="Triangles" value="0" />
+    </property>
+    <property class="ChunkMeshes2">
+      <property name="Vertices" value="64" />
+      <property name="Triangles" value="32" />
+    </property>
+    <property class="ChunkMeshes3">
+      <property name="Vertices" value="0" />
+      <property name="Triangles" value="0" />
+    </property>
+    <property class="ChunkMeshes4">
+      <property name="Vertices" value="0" />
+      <property name="Triangles" value="0" />
+    </property>
+    <property class="ChunkMeshes5">
+      <property name="Vertices" value="1384" />
+      <property name="Triangles" value="2480" />
+    </property>
+  </property>
+</prefab>
