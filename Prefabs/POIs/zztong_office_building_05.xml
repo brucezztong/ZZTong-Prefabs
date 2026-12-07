@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<prefab>
+  <property name="CopyAirBlocks" value="True" />
+  <property name="ExcludeDistantPOIMesh" value="False" />
+  <property name="ExcludePOICulling" value="False" />
+  <property name="DistantPOIYOffset" value="0" />
+  <property name="DifficultyTier" value="2" />
+  <property name="TraderArea" value="False" />
+  <property name="RotationToFaceNorth" value="2" />
+  <property name="EditorGroups" value="commercial" />
+  <property name="Zoning" value="none" />
+  <property name="Tags" value="commercial" />
+  <property name="YOffset" value="-2" />
+  <property name="ShowQuestClearCount" value="1" />
+  <property name="SleeperVolumeSize" value="19, 18, 8#10, 5, 6" />
+  <property name="SleeperVolumeStart" value="3, 2, 14#10, 23, 17" />
+  <property name="SleeperVolumeGroupId" value="0,0" />
+  <property name="SleeperVolumeGroup" value="GroupZomSoldier,1,2,GroupZomSoldier,2,2" />
+  <property name="SleeperIsLootVolume" value="False,False" />
+  <property name="SleeperIsQuestExclude" value="False,False" />
+  <property name="SleeperVolumeFlags" value="0,0" />
+  <property name="PrefabSize" value="25, 26, 25" />
+  <property name="SleeperVolumeTriggeredBy" value=" # " />
+  <property name="AllowDecorations" value="True" />
+  <property name="DuplicateRepeatDistance" value="2000" />
+  <property name="QuestTags" value="clear, fetch, infested" />
+  <property class="Stats">
+    <property name="LightsVolume" value="0" />
+    <property name="TotalVertices" value="73675" />
+    <property name="TotalTriangles" value="42930" />
+    <property class="BlockEntities">
+      <property name="Vertices" value="9881" />
+      <property name="Triangles" value="3931" />
+    </property>
+    <property class="ChunkMeshes0">
+      <property name="Vertices" value="61136" />
+      <property name="Triangles" value="35523" />
+    </property>
+    <property class="ChunkMeshes1">
+      <property name="Vertices" value="0" />
+      <property name="Triangles" value="0" />
+    </property>
+    <property class="ChunkMeshes2">
+      <property name="Vertices" value="940" />
+      <property name="Triangles" value="480" />
+    </property>
+    <property class="ChunkMeshes3">
+      <property name="Vertices" value="0" />
+      <property name="Triangles" value="0" />
+    </property>
+    <property class="ChunkMeshes4">
+      <property name="Vertices" value="0" />
+      <property name="Triangles" value="0" />
+    </property>
+    <property class="ChunkMeshes5">
+      <property name="Vertices" value="1718" />
+      <property name="Triangles" value="2996" />
+    </property>
+  </property>
+  <property class="IndexedBlockOffsets">
+    <property class="TraderOnOff">
+      <property name="0" value="17, 2, 16" />
+      <property name="1" value="17, 8, 16" />
+      <property name="2" value="17, 14, 16" />
+      <property name="3" value="17, 20, 16" />
+      <property name="4" value="20, 14, 17" />
+      <property name="5" value="20, 8, 17" />
+      <property name="6" value="20, 2, 17" />
+      <property name="7" value="16, 2, 14" />
+      <property name="8" value="16, 8, 14" />
+      <property name="9" value="16, 14, 14" />
+    </property>
+    <property class="POILight">
+      <property name="0" value="17, 4, 18" />
+      <property name="1" value="17, 10, 18" />
+      <property name="2" value="17, 16, 18" />
+    </property>
+  </property>
+</prefab>
