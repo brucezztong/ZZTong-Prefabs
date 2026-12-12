@@ -10,6 +10,8 @@ V4.0.033 (ZZ033)
 * Added zztong_shop_xs_20.
 * Added zztong_shop_xs_21.
 * Added zztong_shop_xs_22.
+* Added rwg_tile_jackalsden_intersection_01.
+* Added zztong_jackal_cabin_01.
 * zztong_campground_01 correct to be Tier 1 (not Tier 0).
 
 V3.0.032 (ZZ032)

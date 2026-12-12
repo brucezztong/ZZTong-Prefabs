@@ -1,6 +1,60 @@
 ﻿<rwgmixer>
 
     <!-- **************************************************************
+        Jackal's Den Settlement (A Single Tile Village)
+    ****************************************************************-->
+
+    <append xpath="/rwgmixer/world[@name='tiny']">
+        <property class="jackalsden">
+            <property name="count" value="1, 1, 1"/>
+            <property name="tiles" value="1, 1"/>
+            <property name="distance" value="1"/>
+        </property>
+    </append>
+
+    <append xpath="/rwgmixer/world[@name='small']">
+        <property class="jackalsden">
+            <property name="count" value="1, 1, 1"/>
+            <property name="tiles" value="1, 1"/>
+            <property name="distance" value="1"/>
+        </property>
+    </append>
+
+    <append xpath="/rwgmixer/world[@name='medium']">
+        <property class="jackalsden">
+            <property name="count" value="1, 1, 1"/>
+            <property name="tiles" value="1, 1"/>
+            <property name="distance" value="1"/>
+        </property>
+    </append>
+
+    <append xpath="/rwgmixer/world[@name='large']">
+        <property class="jackalsden">
+            <property name="count" value="1, 1, 1"/>
+            <property name="tiles" value="1, 1"/>
+            <property name="distance" value="1"/>
+        </property>
+    </append>
+
+    <append xpath="/rwgmixer">
+        <township name="jackalsden">
+            <property name="spawn_trader" value="false"/>
+            <property name="spawn_gateway" value="false"/>
+            <property name="biomes" value="desert"/>
+        </township>
+
+        <district name="jackalsden">
+            <property name="spawn_weight" value="1"/>
+            <property name="required_township" value="jackalsden"/>
+            <property name="preview_color" value="0.1,0.5,0.5"/>
+        </district>
+
+        <streettile name="rwg_tile_jackalsden_intersection_zztong_01">
+            <property name="maxdensity" value="150"/>
+        </streettile>
+    </append>
+
+    <!-- **************************************************************
         Ravenswood Settlement (A Single Tile Village)
     ****************************************************************-->
 
@@ -52,7 +106,6 @@
         <streettile name="rwg_tile_ravenswood_intersection_zztong_01">
             <property name="maxdensity" value="150"/>
         </streettile>
-
     </append>
 
     <!-- **************************************************************

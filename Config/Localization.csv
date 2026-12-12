@@ -29,7 +29,8 @@ rwg_tile_gateway_straight_zztong_07,POI,POIName,,x,Gateway,,Tor,Puerta,Porte,Gat
 rwg_tile_gateway_straight_zztong_08,POI,POIName,,x,Gateway,,Tor,Puerta,Porte,Gateway,ゲートウェイ,게이트웨이,Wejście,Portal,Ворота,Geçit,交通枢纽,網關
 rwg_tile_gateway_t_zztong_01,POI,POIName,,x,Gateway,,Tor,Puerta,Porte,Gateway,ゲートウェイ,게이트웨이,Wejście,Portal,Ворота,Geçit,交通枢纽,網關
 rwg_tile_gateway_t_zztong_02,POI,POIName,,x,Gateway Reservoir,,Gateway Reservoir,Depósito de puerta de enlace,Réservoir de passerelle,Gateway Reservoir,ゲートウェイ貯水池,게이트웨이 저수지,Zbiornik bramy,Reservatório de gateway,Воротный водохранилище,Ağ geçidi rezervuarı,枢纽水库,網關水庫
-rwg_tile_ravenswood_cap_zztong_01,POI,POIName,,x,Ravenswood Village,,Ravenswood Village,Pueblo de Ravenswood,Village de Ravenswood,Ravenswood Village,レイヴンズウッドビレッジ,Ravenswood Village,Ravenswood Village,Vila de Ravenswood,Равенсвуд деревня,Ravenswood köyü,拉文斯伍德村,拉文斯伍德村
+rwg_tile_jackalsden_intersection_zztong_01,POI,POIName,,x,The Jackal's Den,,,,,,,,,,,,,
+rwg_tile_ravenswood_intersection_zztong_01,POI,POIName,,x,Ravenswood Village,,Ravenswood Village,Pueblo de Ravenswood,Village de Ravenswood,Ravenswood Village,レイヴンズウッドビレッジ,Ravenswood Village,Ravenswood Village,Vila de Ravenswood,Равенсвуд деревня,Ravenswood köyü,拉文斯伍德村,拉文斯伍德村
 rwg_tile_residential_cap_zztong_01,POI,POIName,,x,Residential,,Wohnen,Residencial,Residential,Residenziale,居住の,주거,Mieszkaniowy,residencial,Жилой,yerleşim,住宅区,住宅
 rwg_tile_residential_corner_zztong_01,POI,POIName,,x,Residential,,Wohnen,Residencial,Residential,Residenziale,居住の,주거,Mieszkaniowy,residencial,Жилой,yerleşim,住宅区,住宅
 rwg_tile_residential_intersection_zztong_01,POI,POIName,,x,Residential,,Wohnen,Residencial,Residential,Residenziale,居住の,주거용,Mieszkaniowy,residencial,Жилой,yerleşim,住宅,住宅
@@ -154,6 +155,7 @@ zztong_intersection_01,POI,POI,,x,Navezgane Tribune Intersection,,Navezgane Trib
 zztong_intersection_02,POI,POI,,x,Navezgane Galleria,,Navezgane Galleria,Návezgane Galleria,Navezgane galeria,Navezgane Galleria,ナベズガネガレリア,Navezgane Galleria,Navezgane Galleria,Galleria Navezgane,Navezgane Galleria,Navezgane Galleria,纳维加纳购物中心,Navezgane Galleria
 zztong_intersection_03,POI,POI,,x,Quad Towers,,Quad -Türme,Torres cuádruples,Tours de quad,Torri quad,クワッドタワー,쿼드 타워,Czarodzowie,Quad Towers,Quad Towers,Dörtlü Kuleler,四方塔,四塔
 zztong_intersection_04,POI,POI,,x,Survivor Fortress,,Überlebende Festung,Fortaleza sobreviviente,Forteresse survivante,Sopravvissuto fortezza,サバイバー要塞,생존자 요새,Survivor Fortress,Fortaleza sobrevivente,Fortress Survivor,Hayatta kalan kale,幸存者要塞,倖存者要塞
+zztong_jackal_cabin_01,POI,POI,,x,The Jackal's Cabin,,,,,,,,,,,,,
 zztong_kzmb_radio_01,POI,POI,,x,KZMB Radio Station,,KZMB -Radiosender,Estación de radio KZMB,Station de radio KZMB,Stazione radio KZMB,KZMBラジオ局,KZMB 라디오 방송국,Stacja radiowa KZMB,Estação de rádio KZMB,Радиостанция KZMB,KZMB Radyo İstasyonu,KZMB广播站,KZMB廣播電台
 zztong_kztv_01,POI,POI,,x,KZTV Television Station,,KZTV -Fernsehsender,Estación de televisión KZTV,Station de télévision KZTV,Stazione televisiva KZTV,KZTVテレビ局,KZTV 텔레비전 방송국,Stacja telewizyjna KZTV,Estação de televisão KZTV,Телевизионная станция KZTV,KZTV Televizyon İstasyonu,KZTV电视台,KZTV電視台
 zztong_landscaper_01,POI,POI,,x,Hun's Landscaping,,Hun's Landschaftsbau,El paisajismo de Hun,Paysage de Hun,Il paesaggio di Hun,フンの造園,훈의 조경,Krajobraz Hun,Paisagismo de Hun,Ландшафтный дизайн Хун,Hun'ın peyzajı,汉氏园艺,匈奴的美化環境
