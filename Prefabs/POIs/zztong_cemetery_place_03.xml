@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<prefab>
+  <property name="CopyAirBlocks" value="True" />
+  <property name="ExcludeDistantPOIMesh" value="False" />
+  <property name="ExcludePOICulling" value="False" />
+  <property name="DistantPOIYOffset" value="0" />
+  <property name="AllowDecorations" value="True" />
+  <property name="DifficultyTier" value="0" />
+  <property name="ShowQuestClearCount" value="1" />
+  <property name="TraderArea" value="False" />
+  <property name="YOffset" value="-3" />
+  <property name="PrefabSize" value="25, 23, 25" />
+  <property name="RotationToFaceNorth" value="2" />
+  <property name="EditorGroups" value="rural" />
+  <property name="Tags" value="cemetery" />
+  <property name="Zoning" value="none" />
+  <property class="IndexedBlockOffsets">
+    <property class="quest_wood_trees">
+      <property name="0" value="23, 3, 23" />
+    </property>
+    <property class="POILight">
+      <property name="0" value="18, 6, 15" />
+    </property>
+    <property class="TraderOnOff">
+      <property name="0" value="18, 4, 8" />
+    </property>
+  </property>
+  <property class="Stats">
+    <property name="LightsVolume" value="0" />
+    <property name="TotalVertices" value="98718" />
+    <property name="TotalTriangles" value="70346" />
+    <property class="BlockEntities">
+      <property name="Vertices" value="86560" />
+      <property name="Triangles" value="61250" />
+    </property>
+    <property class="ChunkMeshes0">
+      <property name="Vertices" value="10178" />
+      <property name="Triangles" value="5872" />
+    </property>
+    <property class="ChunkMeshes1">
+      <property name="Vertices" value="0" />
+      <property name="Triangles" value="0" />
+    </property>
+    <property class="ChunkMeshes2">
+      <property name="Vertices" value="0" />
+      <property name="Triangles" value="0" />
+    </property>
+    <property class="ChunkMeshes3">
+      <property name="Vertices" value="192" />
+      <property name="Triangles" value="96" />
+    </property>
+    <property class="ChunkMeshes4">
+      <property name="Vertices" value="0" />
+      <property name="Triangles" value="0" />
+    </property>
+    <property class="ChunkMeshes5">
+      <property name="Vertices" value="1788" />
+      <property name="Triangles" value="3128" />
+    </property>
+  </property>
+</prefab>
