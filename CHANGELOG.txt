@@ -3,7 +3,7 @@ CHANGE LOG / RELEASE NOTES: (Newest to Oldest)
 V4.0.033 (ZZ033)
 * Removed AllowTopSoilDecorations from XML to go with the game's v3.2 release.
 * Widespread support for the new Sign Tech. (This was a lot of work.)
-* Numerous small adjustments to POIs and bug fixes.
+* Numerous small adjustments to Parts, POIs, Tiles and bug fixes.
 * Replaced the zztong_skyscraper_01 eyesore with something nicer.
 * Added zztong_office_building_04.
 * Added zztong_office_building_05.
