@@ -17,6 +17,8 @@ V4.0.033 (ZZ033)
 * Added zztong_cemetery_place_03.
 * Added zztong_jackal_cabin_01.
 * zztong_campground_01 correct to be Tier 1 (not Tier 0).
+* Added the old Local Color notes back to the modlet for flavor.
+* Added a burried treasure quest of myself for grins.
 
 V3.0.032 (ZZ032)
 * Numerous bug fixes that I didn't record. Whoops.

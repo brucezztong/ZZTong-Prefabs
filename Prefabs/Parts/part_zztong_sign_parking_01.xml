@@ -10,6 +10,9 @@
   <property name="Zoning" value="none" />
   <property name="PrefabSize" value="1, 2, 7" />
   <property name="RotationToFaceNorth" value="2" />
+  <property name="EditorGroups" value="parts" />
+  <property name="AllowDecorations" value="True" />
+  <property name="Tags" value="part" />
   <property class="Stats">
     <property name="LightsVolume" value="0" />
     <property name="TotalVertices" value="76" />
