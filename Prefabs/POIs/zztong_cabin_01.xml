@@ -9,17 +9,17 @@
   <property name="TraderArea" value="False" />
   <property name="PrefabSize" value="25, 14, 25" />
   <property name="RotationToFaceNorth" value="2" />
-  <property name="EditorGroups" value="rural, Wilderness" />
-  <property name="Tags" value="wilderness, rural" />
+  <property name="EditorGroups" value="Wilderness" />
+  <property name="Tags" value="wilderness" />
   <property name="QuestTags" value="clear, fetch, infested" />
-  <property name="POIMarkerSize" value="5, 1, 5#7, 13, 3#3, 4, 4#5, 4, 1#2, 9, 3#1, 3, 1#1, 2, 8#3, 1, 1#1, 1, 1" />
-  <property name="POIMarkerStart" value="10, 2, -2#9, 2, -3#21, 3, 1#17, 3, 18#22, 3, 21#12, 3, 21#2, 3, 9#5, 3, 4#1, 3, 19" />
-  <property name="POIMarkerGroup" value="road,rural,gas,propane,electric,bees,firewood,spikes,stump" />
-  <property name="POIMarkerTags" value="########" />
-  <property name="POIMarkerType" value="RoadExit,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn" />
-  <property name="POIMarkerPartToSpawn" value=",part_driveway_rural_12,part_gas_contraption_01,part_tank_propane_01,part_utility_pole,part_zztong_beehive_01,part_zztong_firewood_02,part_zztong_spikes_wood3,part_zztong_tree_stump_01" />
-  <property name="POIMarkerPartRotations" value="2,2,2,0,1,0,2,0,0" />
-  <property name="POIMarkerPartSpawnChance" value="1,1,0.5,0.5,0.5,0.5,0.5,0.2,0.5" />
+  <property name="POIMarkerSize" value="5, 1, 5#3, 4, 4#5, 4, 1#2, 9, 3#1, 3, 1#1, 2, 8#3, 1, 1#1, 1, 1" />
+  <property name="POIMarkerStart" value="10, 2, -2#21, 3, 1#17, 3, 18#22, 3, 21#12, 3, 21#2, 3, 9#5, 3, 4#1, 3, 19" />
+  <property name="POIMarkerGroup" value="road,gas,propane,electric,bees,firewood,spikes,stump" />
+  <property name="POIMarkerTags" value="#######" />
+  <property name="POIMarkerType" value="RoadExit,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn" />
+  <property name="POIMarkerPartToSpawn" value=",part_gas_contraption_01,part_tank_propane_01,part_utility_pole,part_zztong_beehive_01,part_zztong_firewood_02,part_zztong_spikes_wood3,part_zztong_tree_stump_01" />
+  <property name="POIMarkerPartRotations" value="2,2,0,1,0,2,0,0" />
+  <property name="POIMarkerPartSpawnChance" value="1,0.5,0.5,0.5,0.5,0.5,0.2,0.5" />
   <property name="Zoning" value="none" />
   <property name="YOffset" value="-3" />
   <property name="SleeperVolumeSize" value="6, 9, 10#7, 9, 8#6, 9, 10" />
@@ -30,6 +30,7 @@
   <property name="SleeperIsQuestExclude" value="False,False,False" />
   <property name="SleeperVolumeFlags" value="0,0,0" />
   <property name="SleeperVolumeTriggeredBy" value=" # # " />
+  <property name="AllowDecorations" value="True" />
   <property class="IndexedBlockOffsets">
     <property class="challenge_polymers">
       <property name="0" value="19, 4, 15" />

@@ -170,31 +170,31 @@
 
 	<append xpath="/rwgmixer">
         <streettile name="rwg_tile_commercial_cap_zztong_01">
-            <property name="mintiles" value="1"/>
+            <property name="mintiles" value="0"/>
             <property name="maxtiles" value="2"/>
             <property name="maxdensity" value="250"/>
         </streettile>
 
         <streettile name="rwg_tile_commercial_intersection_zztong_01">
-            <property name="mintiles" value="1"/>
+            <property name="mintiles" value="0"/>
             <property name="maxtiles" value="4"/>
             <property name="maxdensity" value="250"/>
         </streettile>
 
         <streettile name="rwg_tile_commercial_t_zztong_01">
-            <property name="mintiles" value="1"/>
+            <property name="mintiles" value="0"/>
             <property name="maxtiles" value="6"/>
             <property name="maxdensity" value="250"/>
         </streettile>
 
         <streettile name="rwg_tile_commercial_t_zztong_02">
-            <property name="mintiles" value="1"/>
+            <property name="mintiles" value="0"/>
             <property name="maxtiles" value="3"/>
             <property name="maxdensity" value="250"/>
         </streettile>
 
         <streettile name="rwg_tile_commercial_t_zztong_03">
-            <property name="mintiles" value="1"/>
+            <property name="mintiles" value="0"/>
             <property name="maxtiles" value="6"/>
             <property name="maxdensity" value="350"/>
         </streettile>
@@ -253,7 +253,7 @@
 
 	<append xpath="/rwgmixer">
         <streettile name="rwg_tile_industrial_t_zztong_01">
-            <property name="mintiles" value="1"/>
+            <property name="mintiles" value="0"/>
             <property name="maxtiles" value="2"/>
             <property name="maxdensity" value="150"/>
         </streettile>
@@ -344,7 +344,7 @@
 
 	<append xpath="/rwgmixer">
         <streettile name="rwg_tile_rural_corner_zztong_04">
-            <property name="mintiles" value="1"/>
+            <property name="mintiles" value="0"/>
             <property name="maxtiles" value="2"/>
         </streettile>
 	</append>
@@ -408,17 +408,6 @@
 
         <!-- This entry is for more than one POI! -->
         <prefab_spawn_adjust partial_name="zztong_rubble_filler_" biomeTags="burntforest,wasteland"/>
-	</append>
-
-    <!-- **************************************************************
-        This should make sure a POI under development ends up all over
-        the map. This setting is harmless outside of my development
-        environment, so don't worry if you find it active as no POIs
-        should be tagged this way.
-    ****************************************************************-->
-
-	<append xpath="/rwgmixer">
-        <prefab_spawn_adjust tags="zztest" bias="20" min_count="5"/>
 	</append>
 
 </rwgmixer>

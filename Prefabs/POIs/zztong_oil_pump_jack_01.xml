@@ -18,7 +18,7 @@
   <property name="SleeperIsLootVolume" value="False" />
   <property name="SleeperIsQuestExclude" value="False" />
   <property name="SleeperVolumeFlags" value="0" />
-  <property name="Tags" value="wilderness, rural, gateway, zzbartertown" />
+  <property name="Tags" value="rural, gateway, zzbartertown" />
   <property name="DuplicateRepeatDistance" value="2000" />
   <property name="SleeperVolumeTriggeredBy" value=" " />
   <property name="POIMarkerSize" value="3, 1, 2" />
@@ -29,16 +29,17 @@
   <property name="POIMarkerPartToSpawn" value="" />
   <property name="POIMarkerPartRotations" value="2" />
   <property name="POIMarkerPartSpawnChance" value="1" />
+  <property name="AllowDecorations" value="True" />
   <property class="Stats">
     <property name="LightsVolume" value="0" />
-    <property name="TotalVertices" value="43996" />
-    <property name="TotalTriangles" value="20288" />
+    <property name="TotalVertices" value="45128" />
+    <property name="TotalTriangles" value="20672" />
     <property class="BlockEntities">
-      <property name="Vertices" value="35260" />
-      <property name="Triangles" value="12494" />
+      <property name="Vertices" value="36344" />
+      <property name="Triangles" value="12878" />
     </property>
     <property class="ChunkMeshes0">
-      <property name="Vertices" value="6964" />
+      <property name="Vertices" value="7012" />
       <property name="Triangles" value="4698" />
     </property>
     <property class="ChunkMeshes1">
