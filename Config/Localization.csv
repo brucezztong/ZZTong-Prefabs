@@ -33,6 +33,7 @@ rwg_tile_gateway_straight_zztong_07,POI,POIName,,x,Gateway,,Tor,Puerta,Porte,Gat
 rwg_tile_gateway_straight_zztong_08,POI,POIName,,x,Gateway,,Tor,Puerta,Porte,Gateway,ゲートウェイ,게이트웨이,Wejście,Portal,Ворота,Geçit,交通枢纽,網關
 rwg_tile_gateway_t_zztong_01,POI,POIName,,x,Gateway,,Tor,Puerta,Porte,Gateway,ゲートウェイ,게이트웨이,Wejście,Portal,Ворота,Geçit,交通枢纽,網關
 rwg_tile_gateway_t_zztong_02,POI,POIName,,x,Gateway Reservoir,,Gateway Reservoir,Depósito de puerta de enlace,Réservoir de passerelle,Gateway Reservoir,ゲートウェイ貯水池,게이트웨이 저수지,Zbiornik bramy,Reservatório de gateway,Воротный водохранилище,Ağ geçidi rezervuarı,枢纽水库,網關水庫
+rwg_tile_ghosttown_straight_zztong_01,POI,POIName,,x,Ghost Town District,,Geisterstadtviertel,Distrito de la ciudad fantasma,Quartier de la ville fantôme,Distretto della città fantasma,ゴーストタウン地区,유령 마을 지구,Dzielnica Miasta Duchów,Distrito da Cidade Fantasma,Район города-призрака,Hayalet Kasaba Bölgesi,鬼镇区,鬼鎮區
 rwg_tile_jackalsden_intersection_zztong_01,POI,POIName,,x,Jackal District,,Schakalbezirk,Distrito Chacal,District des chacals,Distretto dello Sciacallo,ジャッカル地区,자칼 지구,Dzielnica Szakali,Distrito do Chacal,Шакаловый район,Çakal Bölgesi,豺狼区,豺狼區
 rwg_tile_ravenswood_intersection_zztong_01,POI,POIName,,x,Ravenswood Village,,Ravenswood Village,Pueblo de Ravenswood,Village de Ravenswood,Ravenswood Village,レイヴンズウッドビレッジ,Ravenswood Village,Ravenswood Village,Vila de Ravenswood,Равенсвуд деревня,Ravenswood köyü,拉文斯伍德村,拉文斯伍德村
 rwg_tile_residential_cap_zztong_01,POI,POIName,,x,Residential,,Wohnen,Residencial,Residential,Residenziale,居住の,주거,Mieszkaniowy,residencial,Жилой,yerleşim,住宅区,住宅
@@ -316,6 +317,18 @@ zztong_warehouse_04,POI,POI,,x,Far East Exports,,Fernen Ostenexporte,Exportacion
 zztong_warehouse_05,POI,POI,,x,Quonset Warehouses,,Quonset Lagern,Almacenes de quonset,Entrepôts de quonset,Magazzini quonset,Quonset Warehouses,Quonset 창고,Magazyny Quonset,Questões Questões,Склады Quonset,Quonet depoları,拱形仓库区,Quonset倉庫
 zztong_watering_hole_01,POI,POI,,x,Watering Hole,,Wasserloch,Abrevadero,Trou d'arrosage,Buco di annaffiatura,散水穴,급수 구멍,Wodopój,Brilho de rega,Водопоя,Sulama deliği,水源补给点,澆水孔
 zztong_watering_hole_02,POI,POI,,x,Mega Dew Collector,,Mega Dew -Sammler,Coleccionista de mega rocío,Méga collectionneur,Mega Dew Collector,メガデューコレクター,메가 듀 수집가,Mega Collector,Mega Dew Collector,Mega Dew Collector,Mega Dew Toplayıcı,巨型露水收集器,巨型露水收集器
+zztong_western_filler_01,POI,POI,,x,The Mediocre Corral,,Der mittelmäßige Corral,El corral mediocre,Le corral médiocre,Il recinto mediocre,平凡な囲い,평범한 목장,Przeciętny Corral,O curral medíocre,Посредственный загон,Vasat Corral,平庸的畜栏,平庸的畜欄
+zztong_western_filler_02,POI,POI,,x,Boot Hill,,Boot Hill,colina de arranque,Colline de démarrage,Collina degli stivali,ブーツヒル,부트힐,Wzgórze Boota,Colina da bota,Бут Хилл,Önyükleme Tepesi,布特山,布特山
+zztong_western_filler_03,POI,POI,,x,Wagon Repair,,Wagenreparatur,Reparación de vagones,Réparation de wagons,Riparazione del carro,ワゴンの修理,왜건 수리,Naprawa wagonów,Reparação de vagões,Ремонт вагонов,Vagon Tamiri,货车维修,貨車修理
+zztong_western_filler_04,POI,POI,,x,Work Shed,,Arbeitsschuppen,Cobertizo de trabajo,Hangar de travail,Capannone da lavoro,作業小屋,작업장,Szopa robocza,Galpão de trabalho,Рабочий сарай,Çalışma Kulübesi,工作棚,工作棚
+zztong_western_filler_05,POI,POI,,x,Water Tower,,Wasserturm,Torre de agua,Château d'eau,Torre dell'acqua,給水塔,급수탑,Wieża Ciśnień,Torre de água,Водонапорная башня,Su Kulesi,水塔,水塔
+zztong_western_filler_06,POI,POI,,x,Gallows,,Galgen,Horca,Potence,Forca,絞首台,교수대,Szubienica,Forca,Виселица,Darağacı,绞刑架,絞刑架
+zztong_western_filler_07,POI,POI,,x,Drover's Yard,,Drover's Yard,Patio del pastor,La cour du bouvier,Il cortile di Drover,ドローバーズ・ヤード,드로버스 야드,Ogród Drovera,Quintal do Drover,Двор Дровера,Drover'ın Bahçesi,畜牧者的院子,畜牧者的院子
+zztong_western_filler_08,POI,POI,,x,Woodcutter's Yard,,Holzfällerhof,Patio del leñador,Cour du bûcheron,Il cortile del taglialegna,木こりの庭,나무꾼의 마당,Podwórko Drwala,Quintal do Lenhador,Двор Дровосека,Oduncunun Bahçesi,樵夫的院子,樵夫的院子
+zztong_western_filler_09,POI,POI,,x,Pond,,Teich,Estanque,Étang,Stagno,池,연못,Staw,Lago,Пруд,Gölet,池塘,池塘
+zztong_western_filler_10,POI,POI,,x,Garden,,Garten,Jardín,Jardin,Giardino,庭,정원,Ogród,Jardim,Сад,Bahçe,花园,花園
+zztong_western_filler_11,POI,POI,,x,Orchard,,Obstgarten,Huerta,Verger,Frutteto,オーチャード,과수원,Sad,Pomar,фруктовый сад,meyve bahçesi,果园,果園
+zztong_western_filler_12,POI,POI,,x,Well,,Also,Bien,Bien,BENE,良い,잘,Dobrze,Bem,Хорошо,Kuyu,出色地,出色地
 zztong_wilderness_filler_01,POI,POI,,x,Stoneveil Copse,,Stoneveil Copse,StoneVeil Copse,Stoneveil Copse,Stoneveil Copse,Stoneveil Copse,스톤 브럼 코스,Stoneveil Copse,Stoneveil Copse,Стоунвейл Копс,StoneLeil Copse,Stoneveil Copse,Stoneveil Copse
 zztong_wilderness_filler_02,POI,POI,,x,Whispering Copse,,Flüstern,Copina de susurro,Chuchotement,Sussurrando copse,ささやき声,속삭이는 경찰,Szepczący copse,Sussurrando bosques,Шепот Копсе,Fısıldayan Copse,窃窃私语,竊竊私語
 zztong_wilderness_filler_03,POI,POI,,x,Hunter's Blind,,Jäger ist blind,Ciego del cazador,Le chasseur est aveugle,Hunter's Blind,ハンターの盲目,사냥꾼의 장님,Ślepy Huntera,Hunter é cego,Охотник слепой,Avcı Körü,猎人的盲人,獵人的盲人

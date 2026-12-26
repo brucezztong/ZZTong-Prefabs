@@ -10,13 +10,26 @@ V4.0.033 (ZZ033)
 * Added zztong_shop_xs_20.
 * Added zztong_shop_xs_21.
 * Added zztong_shop_xs_22.
-* Added rwg_tile_jackalsden_intersection_01.
 * Added rwg_tile_cemetery_intersection_01.
+* Added rwg_tile_ghosttown_straight_01.
+* Added rwg_tile_jackalsden_intersection_01.
 * Added zztong_cemetery_place_01.
 * Added zztong_cemetery_place_02.
 * Added zztong_cemetery_place_03.
 * Added zztong_jackal_cabin_01.
-* zztong_campground_01 correct to be Tier 1 (not Tier 0).
+* Added zztong_western_filler_01.
+* Added zztong_western_filler_02.
+* Added zztong_western_filler_03.
+* Added zztong_western_filler_04.
+* Added zztong_western_filler_05.
+* Added zztong_western_filler_06.
+* Added zztong_western_filler_07.
+* Added zztong_western_filler_08.
+* Added zztong_western_filler_09.
+* Added zztong_western_filler_10.
+* Added zztong_western_filler_11.
+* Added zztong_western_filler_12.
+* zztong_campground_01 corrected to be Tier 1 (not Tier 0).
 * Added the old Local Color notes back to the modlet for flavor.
 * Added a burried treasure quest of myself for grins.
 

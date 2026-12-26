@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<prefab>
+  <property name="CopyAirBlocks" value="True" />
+  <property name="ExcludeDistantPOIMesh" value="False" />
+  <property name="ExcludePOICulling" value="False" />
+  <property name="DistantPOIYOffset" value="0" />
+  <property name="AllowDecorations" value="True" />
+  <property name="DifficultyTier" value="0" />
+  <property name="ShowQuestClearCount" value="1" />
+  <property name="TraderArea" value="False" />
+  <property name="YOffset" value="-1" />
+  <property name="PrefabSize" value="10, 16, 25" />
+  <property name="RotationToFaceNorth" value="2" />
+  <property name="EditorGroups" value="oldwest" />
+  <property name="Tags" value="oldwest, westernfiller" />
+  <property name="DuplicateRepeatDistance" value="300" />
+  <property name="Zoning" value="none" />
+  <property class="Stats">
+    <property name="LightsVolume" value="0" />
+    <property name="TotalVertices" value="16817" />
+    <property name="TotalTriangles" value="11128" />
+    <property class="BlockEntities">
+      <property name="Vertices" value="6737" />
+      <property name="Triangles" value="4300" />
+    </property>
+    <property class="ChunkMeshes0">
+      <property name="Vertices" value="9300" />
+      <property name="Triangles" value="5660" />
+    </property>
+    <property class="ChunkMeshes1">
+      <property name="Vertices" value="64" />
+      <property name="Triangles" value="32" />
+    </property>
+    <property class="ChunkMeshes2">
+      <property name="Vertices" value="0" />
+      <property name="Triangles" value="0" />
+    </property>
+    <property class="ChunkMeshes3">
+      <property name="Vertices" value="0" />
+      <property name="Triangles" value="0" />
+    </property>
+    <property class="ChunkMeshes4">
+      <property name="Vertices" value="0" />
+      <property name="Triangles" value="0" />
+    </property>
+    <property class="ChunkMeshes5">
+      <property name="Vertices" value="716" />
+      <property name="Triangles" value="1136" />
+    </property>
+  </property>
+  <property class="IndexedBlockOffsets">
+    <property class="challenge_mech_parts">
+      <property name="0" value="4, 2, 11" />
+    </property>
+    <property class="quest_wood_trees">
+      <property name="0" value="2, 1, 22" />
+    </property>
+    <property class="challenge_stump">
+      <property name="0" value="7, 1, 17" />
+    </property>
+  </property>
+</prefab>

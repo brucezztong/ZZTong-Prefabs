@@ -2,7 +2,7 @@
 <prefab>
   <property name="CopyAirBlocks" value="True" />
   <property name="Zoning" value="Industrial" />
-  <property name="Tags" value="rural, oldwest, cave, entrance" />
+  <property name="Tags" value="rural, cave, entrance" />
   <property name="RotationToFaceNorth" value="2" />
   <property name="TraderArea" value="False" />
   <property name="ExcludeDistantPOIMesh" value="False" />
@@ -12,7 +12,7 @@
   <property name="SleeperVolumeGameStageAdjust" value="" />
   <property name="SleeperIsLootVolume" value="False,False,False" />
   <property name="DistantPOIYOffset" value="0" />
-  <property name="EditorGroups" value="oldwest, rural, cave" />
+  <property name="EditorGroups" value="rural, cave" />
   <property name="SleeperIsBossVolume" value="False" />
   <property name="DifficultyTier" value="1" />
   <property name="ExcludePOICulling" value="False" />
@@ -32,7 +32,10 @@
   <property name="POIMarkerPartRotations" value="2,2,0,0,1,0,1,1,2,3,0" />
   <property name="POIMarkerPartSpawnChance" value="0.5,1,0.5,0.2,0.3,0.2,0.2,1,1,1,1" />
   <property name="YOffset" value="-11" />
+  <property name="AllowDecorations" value="True" />
+  <property name="DuplicateRepeatDistance" value="3000" />
   <property class="Stats">
+    <property name="LightsVolume" value="0" />
     <property name="TotalVertices" value="339608" />
     <property name="TotalTriangles" value="167445" />
     <property class="BlockEntities">
