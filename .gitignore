@@ -6,3 +6,5 @@ parts-check-results.csv
 Localization-Trans.txt
 rwgscan.html
 .claude
+StampMaker/cache/
+__pycache__/
