@@ -13,14 +13,19 @@ from PIL import Image, ImageDraw, ImageTk
 
 import canyoncore
 import cratercore
+import terraincore
 import lakecore
 import stampcore as core
 from canyonpanel import CanyonPanel
 from craterpanel import CraterPanel
+from terrainpanel import TerrainPanel
 from lakepanel import LakePanel
 from riverpanel import RiverPanel
 
 BROWSE_URL = "https://opentopomap.org/#map=13/39.33177/-82.07208"
+
+
+SLICED = ("canyon", "crater") + core.TERRAIN      # types shown as lit relief with a slice
 
 
 class OptionsDialog(tk.Toplevel):
@@ -144,8 +149,14 @@ class App(tk.Tk):
                             ("crater", "Craters")):
             ttk.Radiobutton(head, text=title, value=kind, variable=self.mode,
                             command=self.switch_mode).pack(side="left", padx=(12, 0))
+        land = ttk.Frame(left)
+        land.pack(fill="x", pady=(0, 2))
+        ttk.Label(land, text="Terrain:").pack(side="left")
+        for kind in core.TERRAIN:
+            ttk.Radiobutton(land, text=kind.title(), value=kind, variable=self.mode,
+                            command=self.switch_mode).pack(side="left", padx=(12, 0))
         self.tree = ttk.Treeview(left, columns=("file", "desc", "state"),
-                                 show="headings", height=21, selectmode="browse")
+                                 show="headings", height=20, selectmode="browse")
         for column, title, width in (("file", "File name", 155),
                                      ("desc", "Description", 180),
                                      ("state", "State", 90)):
@@ -225,6 +236,8 @@ class App(tk.Tk):
                        "lake": LakePanel(self, self, on_change=self.shape_changed),
                        "canyon": CanyonPanel(self, self, on_change=self.shape_changed),
                        "crater": CraterPanel(self, self, on_change=self.shape_changed)}
+        for kind in core.TERRAIN:
+            self.panels[kind] = TerrainPanel(self, self, self.shape_changed, kind)
         # controls about picking a real place; craters have none
         self.place_widgets = [w for w in middle.grid_slaves()
                               if int(w.grid_info()["row"]) in (0, 1, 4, 7, 8, 9)]
@@ -264,7 +277,7 @@ class App(tk.Tk):
         elif self.unsaved_changes():
             text, colour = "UNSAVED CHANGES", "#c0392b"
         elif core.is_stale(self.data, s):
-            text, colour = "Saved. PNG needs generating", "#b9770e"
+            text, colour = "Saved. Needs generating", "#b9770e"
         else:
             text, colour = "Saved and generated", "#2e7d32"
         if s and s.get("locked"):
@@ -342,7 +355,7 @@ class App(tk.Tk):
             self.find_button.config(text=f"Find {noun}")
             self.ways_label.config(text=f"{noun.title()} (click here or on the map to choose)")
         self.view_panel(kind)
-        self.show_place_controls(kind != "crater")
+        self.show_place_controls(kind not in core.GENERATED)
         if changed:
             self.entry_id = None
             self.refresh_list()
@@ -361,10 +374,11 @@ class App(tk.Tk):
 
     def untouched(self):
         """A new stamp that nothing has been done to."""
-        if self.kind != "crater":
+        if self.kind not in core.GENERATED:
             return not self.url.get().strip()
+        defaults = core.DEFAULTS[self.kind]
         return not self.desc.get().strip() and all(
-            var.get() == f"{core.CRATER[key]:.6g}" for key, var in self.shape.items() if key != "seed")
+            var.get() == f"{defaults[key]:.6g}" for key, var in self.shape.items() if key != "seed")
 
     def chosen_groups(self):
         selected = set(self.chosen())
@@ -376,7 +390,9 @@ class App(tk.Tk):
 
     def picture_of(self, rgba, ground):
         """The preview picture of a stamp image, and its height change."""
-        if self.kind not in ("canyon", "crater"):
+        if self.kind in core.TERRAIN:
+            return terraincore.picture(rgba), rgba          # already heights
+        if self.kind not in SLICED:
             return core.preview_of_stamp(rgba, ground), None
         a = np.asarray(rgba).astype(float)
         change = (a[..., 0] - 35) * a[..., 3] / 255
@@ -385,8 +401,7 @@ class App(tk.Tk):
     def mark_slice(self):
         """Show on a canyon preview where the panel's slice is taken."""
         self.canvas.delete("slice")
-        if not self.on_map and self.panel in (self.panels["canyon"], self.panels["crater"]) \
-                and self.panel.change is not None:
+        if not self.on_map and getattr(self.panel, "change", None) is not None:
             y = self.panel.row()
             self.canvas.create_line(0, y, core.SIZE, y, fill="#d0342c", dash=(6, 4), tags="slice")
 
@@ -417,7 +432,7 @@ class App(tk.Tk):
         for key, (low, high) in core.LIMITS[self.kind].items():
             if not low <= shape[key] <= high:
                 raise ValueError(f"{key.replace('_', ' ').capitalize()} must be {low} to {high}.")
-        if self.kind == "crater" and shape["seed"] != int(shape["seed"]):
+        if self.kind in core.GENERATED and shape["seed"] != int(shape["seed"]):
             raise ValueError("The seed must be a whole number.")
         if self.kind == "river" and shape["bed_width"] >= shape["top_width"]:
             raise ValueError("The bed must be narrower than the top.")
@@ -514,14 +529,14 @@ class App(tk.Tk):
         self.tree.tag_configure("game", foreground="#666666")
         if self.show_game.get():
             for name in core.game_stamps(self.data):
-                if re.sub(r"_\d+$", "", name) != self.kind:
+                if re.sub(r"_\d+$", "", name).replace("desert_mountains", "mountains") != self.kind:
                     continue
                 self.tree.insert("", "end", iid="game:" + name, tags=("game",),
                                  values=(name, "Game stamp", "read only"))
         if self.entry_id and self.tree.exists(self.entry_id):
             self.tree.selection_set(self.entry_id)
         self.folder_label.config(
-            text=f"{len(mine)} {self.kind}{'' if len(mine) == 1 else 's'}, {len(self.data['stamps'])} in all. "
+            text=f"{len(mine)} {self.kind} stamp{'' if len(mine) == 1 else 's'}, {len(self.data['stamps'])} in all. "
                  f"Output: {core.output_dir(self.data)}")
 
     def new_entry(self, kind=None):
@@ -539,18 +554,20 @@ class App(tk.Tk):
         self.ways.delete(0, "end")
         self.canvas.delete("all")
         self.caption.config(text="Preview")
-        for kind_name in ("canyon", "crater"):
+        for kind_name in SLICED:
             self.panels[kind_name].set_change(None)
         self.on_map = False
         if self.live_job:
             self.after_cancel(self.live_job)
             self.live_job = None
-        if self.kind == "crater":
+        if self.kind in core.GENERATED:
             self.url.set(cratercore.NO_PLACE)
             self.width_km.set("1")
             self.shape["seed"].set(str(random.randrange(100000)))
             self.live_job = self.after(150, self.live_preview)
             self.say("Set the sliders, press Reroll until you like it, then Save to list.")
+            if self.kind in core.TERRAIN:
+                self.say("Choose a style and biome, press Reroll until you like it, then Save to list.")
         else:
             self.say(f"New {self.kind}: paste a map address, then press Find.")
 
@@ -615,18 +632,21 @@ class App(tk.Tk):
         s = self.entry()
         path = s and core.stamp_path(self.data, s)
         if path and path.exists():
-            with Image.open(path) as image:
-                rgba = image.convert("RGBA")
-                picture, change = self.picture_of(rgba, self.ground())
-                self.show_image(picture, f"Built stamp, water as on ground at {self.ground()}"
-                                if self.kind == "lake" else f"Built stamp: {s['file']}")
-                if change is not None:
-                    self.panel.set_change(change)
-                    self.mark_slice()
+            if self.kind in core.TERRAIN:
+                rgba = canyoncore.change_of_file(path)[0]
+            else:
+                with Image.open(path) as image:
+                    rgba = image.convert("RGBA")
+            picture, change = self.picture_of(rgba, self.ground())
+            self.show_image(picture, f"Built stamp, water as on ground at {self.ground()}"
+                            if self.kind == "lake" else f"Built stamp: {s['file']}")
+            if change is not None:
+                self.panel.set_change(change)
+                self.mark_slice()
         else:
             self.canvas.delete("all")
             self.caption.config(text="Not built yet")
-            for kind in ("canyon", "crater"):
+            for kind in SLICED:
                 self.panels[kind].set_change(None)
 
     def show_game_stamp(self, name):
@@ -639,6 +659,8 @@ class App(tk.Tk):
         self.viewing_game = True
         if name.startswith(("canyon", "crater")):
             self.show_relief_file(core.game_stamps(self.data)[name], f"Game stamp: {name}, {detail}")
+        elif self.kind in core.TERRAIN:
+            self.show_relief_file(core.game_stamps(self.data)[name], f"Game stamp: {name}")
         if name.startswith("river"):
             self.view_panel("river", core.GAME_RIVER)
         elif name in core.GAME_LAKES:
@@ -648,7 +670,9 @@ class App(tk.Tk):
     def show_relief_file(self, path, caption):
         """A canyon or crater from a file: lit relief, and a slice in the panel."""
         change, wet = canyoncore.change_of_file(path)
-        self.show_image(canyoncore.picture(change, wet, self.panels[self.kind].ground.get()), caption)
+        picture = terraincore.picture(change) if self.kind in core.TERRAIN \
+            else canyoncore.picture(change, wet, self.panels[self.kind].ground.get())
+        self.show_image(picture, caption)
         self.viewing_game = True
         self.view_panel(self.kind)
         self.panel.show_file(change, wet)
@@ -657,14 +681,16 @@ class App(tk.Tk):
     def other_files(self):
         """Stamp images of this type in the output folder that are not in the list."""
         listed = {s["file"].lower() for s in self.data["stamps"]}
-        return {path.stem: path for path in sorted(core.output_dir(self.data).glob(f"{self.kind}*.png"))
-                if path.stem.lower() not in listed}
+        words = [""] + [f"{word}_" for _, word in core.BIOMES if word and self.kind in core.TERRAIN]
+        found = [path for word in words for path in core.output_dir(self.data).glob(
+            f"{word}{self.kind}*{core.suffix(self.kind)}")]
+        return {path.stem: path for path in sorted(found) if path.stem.lower() not in listed}
 
     def show_other_file(self, name):
         try:
             path = self.other_files()[name]
-            caption = f"{name}.png: not made with this list"
-            if self.kind in ("canyon", "crater"):
+            caption = f"{path.name}: not made with this list"
+            if self.kind in SLICED:
                 self.show_relief_file(path, caption)
             else:
                 picture, detail = core.preview_of_game_stamp(path)
@@ -712,14 +738,26 @@ class App(tk.Tk):
         OptionsDialog(self)
 
     def apply_options(self, prefix, output, game):
-        suggested = self.entry_id is None and self.file.get() == core.suggest_name(self.data, self.kind)
+        biome = self.biome()
+        suggested = self.entry_id is None and \
+            self.file.get() == core.suggest_name(self.data, self.kind, biome)
         self.data.update(prefix=prefix, output_dir=output, game_dir=game)
         core.save_list(self.data)
         if suggested:
-            self.file.set(core.suggest_name(self.data, self.kind))
+            self.file.set(core.suggest_name(self.data, self.kind, biome))
         self.refresh_list()
 
     # ------------------------------------------------------------ editing
+
+    def biome(self):
+        return int(self.shape["biome"].get()) if self.kind in core.TERRAIN else 0
+
+    def name_for_biome(self):
+        """The biome is part of the file name."""
+        if self.entry():
+            self.file.set(core.with_biome(self.file.get().strip(), self.kind, self.biome()))
+        else:
+            self.file.set(core.suggest_name(self.data, self.kind, self.biome()))
 
     def open_map(self):
         webbrowser.open(self.url.get().strip() or BROWSE_URL)
@@ -741,8 +779,8 @@ class App(tk.Tk):
         self.fetch(then=self.preview if self.kind == "canyon" else None)
 
     def save_and_show(self):
-        if self.kind == "crater":
-            self.panels["crater"].snap()
+        if self.kind in core.GENERATED:
+            self.panels[self.kind].snap()
         if self.save_entry():
             self.preview()
 
@@ -766,11 +804,11 @@ class App(tk.Tk):
                 return
             self.groups, self.fetched_for = groups, (url, width)
             pick = {"lake": lakecore.default_selection, "river": core.default_selection,
-                    "canyon": lambda found: ["area"], "crater": lambda found: ["area"]}[kind]
+                    "canyon": lambda found: ["area"]}.get(kind, lambda found: ["area"])
             selected = [k for k in keep if any(g["key"] == k for g in groups)] or pick(groups)
             self.ways.delete(0, "end")
             for index, g in enumerate(groups):
-                if kind == "crater":
+                if kind in core.GENERATED:
                     text = g["name"]
                 elif kind == "canyon":
                     text = f"{g['name']}  (ground from {g['low']:.0f} m to {g['high']:.0f} m)"
@@ -796,7 +834,7 @@ class App(tk.Tk):
             return False
 
     def show_map(self):
-        if not self.groups or self.kind == "crater":
+        if not self.groups or self.kind in core.GENERATED:
             return
         image = Image.new("RGB", (core.SIZE, core.SIZE), "#ddd8cc")
         draw = ImageDraw.Draw(image)
@@ -1007,9 +1045,12 @@ class App(tk.Tk):
             return
         entry = dict(existing) if existing else {"id": uuid.uuid4().hex, "type": self.kind, "locked": False}
         name = self.file.get().strip()
-        problem = core.name_problem(self.data, entry, name)
+        if entry["type"] in core.TERRAIN:          # keep the name in step with the biome
+            name = core.with_biome(name, entry["type"], shape["biome"])
+            self.file.set(name)
+        problem = core.name_problem(self.data, entry, name, shape.get("biome", 0))
         renamed = existing is not None and existing["file"] != name
-        target = core.output_dir(self.data) / f"{name}.png"
+        target = core.output_dir(self.data) / f"{name}{core.suffix(entry['type'])}"
         if not problem and (existing is None or renamed) and target.exists():
             problem = "A file with that name is already in the output folder."
         if problem:

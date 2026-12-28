@@ -47,9 +47,26 @@ CANYON = {"depth": 30, "rise": 0, "share": 40, "smooth": 4, "edge": 80,
 # The game's crater_01 is a cluster of bowls up to 14 deep with low rims.
 CRATER = {"count": 9, "largest": 240, "smallest": 60, "depth": 16, "rim": 3,
           "floor": 10, "rough": 40, "peak": 0, "seed": 1, "spread": 100}
+# Terrain stamps: made from noise, written as .raw, named for a biome or for all.
+TERRAIN = ("plains", "hills", "mountains")
+GENERATED = ("crater",) + TERRAIN          # no map, nothing to download
+BIOMES = (("Any", ""), ("Forest", "forest"), ("Burnt forest", "burntForest"),
+          ("Desert", "desert"), ("Snow", "snow"), ("Wasteland", "wasteland"))
+_TERRAIN = {"style": 0, "cover": 100, "rough": 50, "steep": 80, "edge": 60, "seed": 1, "biome": 0}
+_BUMPS = {"bumps": 0, "bump_height": 15, "bump_width": 20}     # plains and hills only
+PLAINS = dict(_TERRAIN, height=10, size=120, **_BUMPS)
+HILLS = dict(_TERRAIN, height=18, size=170, cover=55, **_BUMPS)
+MOUNTAINS = dict(_TERRAIN, height=110, size=260, cover=55)
+_TERRAIN_LIMITS = {"cover": (5, 100), "rough": (0, 100), "steep": (0, 100), "edge": (10, 200),
+                   "seed": (0, 99999), "biome": (0, 5)}
 DEFAULTS = {"river": GAME_RIVER, "lake": dict(GAME_LAKE, depth=24, shore_width=60),
-            "canyon": CANYON, "crater": CRATER}
+            "canyon": CANYON, "crater": CRATER,
+            "plains": PLAINS, "hills": HILLS, "mountains": MOUNTAINS}
+_BUMP_LIMITS = {"bumps": (0, 5), "bump_height": (3, 40), "bump_width": (8, 80)}
 LIMITS = {
+    "plains": dict(_TERRAIN_LIMITS, **_BUMP_LIMITS, style=(0, 1), height=(2, 30), size=(30, 400)),
+    "hills": dict(_TERRAIN_LIMITS, **_BUMP_LIMITS, style=(0, 3), height=(4, 80), size=(40, 500)),
+    "mountains": dict(_TERRAIN_LIMITS, style=(0, 2), height=(20, 200), size=(60, 700)),
     "crater": {"count": (1, 300), "largest": (20, 600), "smallest": (10, 400), "depth": (3, 34),
                "rim": (0, 10), "floor": (0, 80), "rough": (0, 100), "peak": (0, 1),
                "seed": (0, 99999), "spread": (15, 100)},
@@ -235,6 +252,9 @@ def _distance_to_lines(lines, reach):
 def profile_of(entry):
     """The cross-section of a list entry, converting entries saved before
     the shape could be edited."""
+    if entry.get("type") in TERRAIN:
+        defaults = DEFAULTS[entry["type"]]
+        return {key: entry.get(key, defaults[key]) for key in defaults}
     if entry.get("type") == "crater":
         return {key: entry.get(key, CRATER[key]) for key in CRATER}
     if entry.get("type") == "canyon":
@@ -380,27 +400,47 @@ def output_dir(data):
     return path if path.is_absolute() else (HERE / path).resolve()
 
 
+def suffix(kind):
+    return ".raw" if kind in TERRAIN else ".png"
+
+
 def stamp_path(data, entry):
-    return output_dir(data) / f"{entry['file']}.png"
+    return output_dir(data) / f"{entry['file']}{suffix(entry['type'])}"
 
 
-def suggest_name(data, kind):
+def stem_start(kind, biome=0):
+    """What a file name of this type and biome has to begin with."""
+    word = BIOMES[int(biome)][1] if kind in TERRAIN else ""
+    return f"{word}_{kind}" if word else kind
+
+
+def with_biome(name, kind, biome):
+    """'name' with its beginning changed to suit the biome."""
+    if kind not in TERRAIN:
+        return name
+    words = "|".join(word for _, word in BIOMES if word)
+    rest = re.sub(rf"^((?:{words})_)?{kind}", "", name)
+    return stem_start(kind, biome) + rest
+
+
+def suggest_name(data, kind, biome=0):
     taken = {s["file"].lower() for s in data["stamps"]}
     folder = output_dir(data)
     number = 1
     while True:
-        name = f"{kind}_{data['prefix']}_{number:02d}"
-        if name.lower() not in taken and not (folder / f"{name}.png").exists():
+        name = f"{stem_start(kind, biome)}_{data['prefix']}_{number:02d}"
+        if name.lower() not in taken and not (folder / f"{name}{suffix(kind)}").exists():
             return name
         number += 1
 
 
-def name_problem(data, entry, name):
+def name_problem(data, entry, name, biome=0):
     """Why 'name' cannot be used for 'entry' (None if it is fine)."""
     if not re.fullmatch(r"[A-Za-z0-9_]+", name):
         return "Use only letters, numbers and underscores."
-    if not name.startswith(entry["type"]):
-        return f"The name must start with '{entry['type']}', or the game will not use it."
+    start = stem_start(entry["type"], biome)
+    if not name.startswith(start):
+        return f"The name must start with '{start}', or the game will not use it."
     for other in data["stamps"]:
         if other is not entry and other.get("id") != entry.get("id") \
                 and other["file"].lower() == name.lower():
@@ -410,6 +450,14 @@ def name_problem(data, entry, name):
 
 def _shape_signature(entry):
     shape = profile_of(entry)
+    if entry.get("type") in TERRAIN:
+        del shape["biome"]               # only the file name depends on it
+        if shape["style"] == 2 and entry["type"] != "plains":
+            shape["outlets"] = 1         # buttes and mesas: rebuild those made before
+        if not shape.get("bumps"):       # same image as before there were bumps
+            for key in _BUMPS:
+                shape.pop(key, None)
+        return shape
     shape["heights"] = "fine"            # rebuild images made with whole blocks
     if shape.get("spread") == 100:       # same image as before there was a spread
         del shape["spread"]
@@ -436,6 +484,8 @@ def is_stale(data, entry):
 
 def fetch(kind, lat, lon, width_m):
     """The things of this kind that can be chosen in the square."""
+    if kind in TERRAIN:
+        return [{"key": "area", "name": kind.title()}]
     if kind == "canyon":
         import canyoncore
         return canyoncore.fetch_terrain(lat, lon, width_m)
@@ -448,7 +498,11 @@ def fetch(kind, lat, lon, width_m):
 
 
 def render(kind, chosen, shape):
-    """The stamp image for the chosen waterways, lakes or terrain."""
+    """The stamp image for the chosen waterways, lakes or terrain.
+    For plains, hills and mountains it is an array of heights instead."""
+    if kind in TERRAIN:
+        import terraincore
+        return terraincore.heights(kind, shape)
     if kind == "canyon":
         import canyoncore
         return canyoncore.render_canyon(chosen, shape)
@@ -471,7 +525,11 @@ def build_stamp(data, entry):
     image = render(entry["type"], chosen, profile_of(entry))
     path = stamp_path(data, entry)
     path.parent.mkdir(parents=True, exist_ok=True)
-    image.save(path)
+    if entry["type"] in TERRAIN:
+        import terraincore
+        terraincore.write(path, image)
+    else:
+        image.save(path)
     entry["built"] = signature(entry)
     return path
 

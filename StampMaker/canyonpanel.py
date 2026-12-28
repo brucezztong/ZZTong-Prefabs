@@ -141,7 +141,7 @@ class CanyonPanel(RiverPanel):
         line = None if self.change is None else self.change[self.row()]
         # fit whatever the stamp holds into the height of the drawing
         top = max(float(line.max()) if line is not None else shape.get("rise", 0), 4)
-        bottom = max(float(-self.change.min()) if self.change is not None else shape["depth"],
+        bottom = max(float(-self.change.min()) if self.change is not None else shape.get("depth", 0),
                      ground - 30, 4)
         scale = min(3.0, (HEIGHT - 40) / (top + bottom))
         ground_y = 24 + top * scale
