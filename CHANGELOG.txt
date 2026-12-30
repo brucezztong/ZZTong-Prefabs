@@ -31,6 +31,8 @@ V4.0.033 (ZZ033)
 * Added zztong_western_filler_12.
 * zztong_campground_01 corrected to be Tier 1 (not Tier 0).
 * Added the old Local Color notes back to the modlet for flavor.
+* Added ZZTong Prefab Challenges to give magazine bundles to cover for the loss
+    of magazines players will experience from the Notes and Ads.
 * Added a burried treasure quest of myself for grins.
 * With the assistance of Claude (AI) made a tool to help me make stamps.
 * Added canyon_zztong_05 stamp.

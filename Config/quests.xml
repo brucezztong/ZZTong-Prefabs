@@ -1,8 +1,63 @@
 ﻿<quests>
     <append xpath="/quests">
+
+        <!-- **********************************************************
+            Putting Note and Ad Challenges in place...
+        *********************************************************** -->
+
+        <quest id="zztong_quest_ads1" template="challengegroup_reward_homesteading">
+            <variable name="name" value="zztongGroupAds1"/>
+            <variable name="subtitle" value="zztongGroupAds1"/>
+            <variable name="description" value="zztongRowDesc"/>
+            <variable name="completion" value="zztongRewardDone"/>
+            <reward type="Exp" value="400"/>
+            <reward type="Item" id="questRewardT1SkillMagazineBundle" ischosen="true" isfixed="true" value="1"/>
+        </quest>
+        <quest id="zztong_quest_ads2" template="challengegroup_reward_homesteading">
+            <variable name="name" value="zztongGroupAds2"/>
+            <variable name="subtitle" value="zztongGroupAds2"/>
+            <variable name="description" value="zztongRowDesc"/>
+            <variable name="completion" value="zztongRewardDone"/>
+            <reward type="Exp" value="400"/>
+            <reward type="Item" id="questRewardT1SkillMagazineBundle" ischosen="true" isfixed="true" value="1"/>
+        </quest>
+        <quest id="zztong_quest_ads3" template="challengegroup_reward_homesteading">
+            <variable name="name" value="zztongGroupAds3"/>
+            <variable name="subtitle" value="zztongGroupAds3"/>
+            <variable name="description" value="zztongRowDesc"/>
+            <variable name="completion" value="zztongRewardDone"/>
+            <reward type="Exp" value="450"/>
+            <reward type="Item" id="questRewardT1SkillMagazineBundle" ischosen="true" isfixed="true" value="1"/>
+        </quest>
+        <quest id="zztong_quest_notes1" template="challengegroup_reward_homesteading">
+            <variable name="name" value="zztongGroupNotes1"/>
+            <variable name="subtitle" value="zztongGroupNotes1"/>
+            <variable name="description" value="zztongRowDesc"/>
+            <variable name="completion" value="zztongRewardDone"/>
+            <reward type="Exp" value="400"/>
+            <reward type="Item" id="questRewardT1SkillMagazineBundle" ischosen="true" isfixed="true" value="1"/>
+        </quest>
+        <quest id="zztong_quest_notes2" template="challengegroup_reward_homesteading">
+            <variable name="name" value="zztongGroupNotes2"/>
+            <variable name="subtitle" value="zztongGroupNotes2"/>
+            <variable name="description" value="zztongRowDesc"/>
+            <variable name="completion" value="zztongRewardDone"/>
+            <reward type="Exp" value="400"/>
+            <reward type="Item" id="questRewardT1SkillMagazineBundle" ischosen="true" isfixed="true" value="1"/>
+        </quest>
+        <quest id="zztong_quest_notes3" template="challengegroup_reward_homesteading">
+            <variable name="name" value="zztongGroupNotes3"/>
+            <variable name="subtitle" value="zztongGroupNotes3"/>
+            <variable name="description" value="zztongRowDesc"/>
+            <variable name="completion" value="zztongRewardDone"/>
+            <reward type="Exp" value="450"/>
+            <reward type="Item" id="questRewardT1SkillMagazineBundle" ischosen="true" isfixed="true" value="1"/>
+        </quest>
+
         <!-- **********************************************************
             Immortalizing Myself With A Quest. Mourn Me, LOL.
         *********************************************************** -->
+
         <quest id="treasure_zztong">
             <property name="name_key" value="treasure_zztong"/>
             <property name="subtitle_key" value="treasure_zztong"/>
