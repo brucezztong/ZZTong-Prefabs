@@ -21,7 +21,7 @@
   <property name="SleeperVolumeFlags" value="0" />
   <property name="SleeperVolumeTriggeredBy" value=" " />
   <property name="EditorGroups" value="rural" />
-  <property name="Tags" value="countryresidential, rural, gateway, zzbartertown" />
+  <property name="Tags" value="rural, gateway, bartertown" />
   <property name="POIMarkerSize" value="5, 13, 2#1, 1, 1#5, 13, 1#5, 13, 3" />
   <property name="POIMarkerStart" value="12, 2, -2#6, 3, 23#12, 2, -1#12, 2, -3" />
   <property name="POIMarkerGroup" value="driveway,stump,driveway,new" />
@@ -30,7 +30,9 @@
   <property name="POIMarkerPartToSpawn" value="part_zztong_driveway_gateway_05,part_zztong_tree_stump_01,part_driveway_countryresidential_07,part_driveway_rural_02" />
   <property name="POIMarkerPartRotations" value="2,0,2,2" />
   <property name="POIMarkerPartSpawnChance" value="1,0.4,1,1" />
+  <property name="AllowDecorations" value="True" />
   <property class="Stats">
+    <property name="LightsVolume" value="0" />
     <property name="TotalVertices" value="110563" />
     <property name="TotalTriangles" value="66795" />
     <property class="BlockEntities">

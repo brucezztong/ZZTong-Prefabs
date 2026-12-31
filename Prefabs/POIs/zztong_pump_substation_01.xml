@@ -13,14 +13,14 @@
   <property name="SleeperVolumeSize" value="17, 11, 18" />
   <property name="SleeperVolumeStart" value="4, 5, 4" />
   <property name="SleeperVolumeGroupId" value="0" />
-  <property name="SleeperVolumeGroup" value="3ZomUtilityWorker,3,4" />
+  <property name="SleeperVolumeGroup" value="ZomUtilityWorker,3,4" />
   <property name="SleeperIsLootVolume" value="False" />
   <property name="SleeperIsQuestExclude" value="False" />
   <property name="SleeperVolumeFlags" value="0" />
   <property name="SleeperVolumeTriggeredBy" value=" " />
   <property name="YOffset" value="-5" />
   <property name="EditorGroups" value="industrial" />
-  <property name="Tags" value="industrial, rural, gateway, zzbartertown" />
+  <property name="Tags" value="industrial, rural, gateway, bartertown" />
   <property name="POIMarkerSize" value="3, 13, 2" />
   <property name="POIMarkerStart" value="7, 4, -2" />
   <property name="POIMarkerGroup" value="drive" />
@@ -29,16 +29,18 @@
   <property name="POIMarkerPartToSpawn" value="part_zztong_driveway_gateway_03" />
   <property name="POIMarkerPartRotations" value="2" />
   <property name="POIMarkerPartSpawnChance" value="1" />
+  <property name="AllowDecorations" value="True" />
   <property class="Stats">
-    <property name="TotalVertices" value="85447" />
-    <property name="TotalTriangles" value="40184" />
+    <property name="LightsVolume" value="0" />
+    <property name="TotalVertices" value="85131" />
+    <property name="TotalTriangles" value="39872" />
     <property class="BlockEntities">
       <property name="Vertices" value="65834" />
       <property name="Triangles" value="22668" />
     </property>
     <property class="ChunkMeshes0">
-      <property name="Vertices" value="17609" />
-      <property name="Triangles" value="14000" />
+      <property name="Vertices" value="17293" />
+      <property name="Triangles" value="13688" />
     </property>
     <property class="ChunkMeshes1">
       <property name="Vertices" value="0" />
@@ -71,6 +73,14 @@
     </property>
     <property class="challenge_polymers">
       <property name="0" value="21, 5, 9" />
+    </property>
+    <property class="challenge_sinks">
+      <property name="0" value="16, 5, 13" />
+      <property name="1" value="16, 6, 13" />
+      <property name="2" value="16, 5, 17" />
+      <property name="3" value="16, 6, 17" />
+      <property name="4" value="16, 5, 21" />
+      <property name="5" value="16, 6, 21" />
     </property>
     <property class="challenge_mech_parts">
       <property name="0" value="13, 6, 16" />
