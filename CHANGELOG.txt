@@ -13,6 +13,12 @@ V4.0.033 (ZZ033)
 * Added rwg_tile_cemetery_intersection_01.
 * Added rwg_tile_ghosttown_straight_01.
 * Added rwg_tile_jackalsden_intersection_01.
+* Changed rwg_tile_gateway_intersection_zztong_02 to rwg_tile_bartertown_intersection_zztong_01.
+* Changed zztong_bartertown_bobx into zztong_bartertown_trader_01.
+* Removed zztong_bartertown_hughx.
+* Removed zztong_bartertown_jenx.
+* Removed zztong_bartertown_joelx.
+* Removed zztong_bartertown_rektx.
 * Added zztong_cemetery_place_01.
 * Added zztong_cemetery_place_02.
 * Added zztong_cemetery_place_03.
