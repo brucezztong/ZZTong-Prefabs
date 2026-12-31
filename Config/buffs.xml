@@ -1,0 +1,58 @@
+<buffs>
+
+    <!-- **************************************************************
+        Localization Challenges...
+    *************************************************************** -->
+
+    <append xpath="/buffs/buff[@name='buffStatusCheck02']">
+        <effect_group name="ZZTong Landmarks">
+            <triggered_effect trigger="onSelfBuffUpdate" action="CallGameEvent" event="zztong_check_bartertown" allow_client_call="true"/>
+            <triggered_effect trigger="onSelfBuffUpdate" action="CallGameEvent" event="zztong_check_cemetery" allow_client_call="true"/>
+            <triggered_effect trigger="onSelfBuffUpdate" action="CallGameEvent" event="zztong_check_ghosttown" allow_client_call="true"/>
+            <triggered_effect trigger="onSelfBuffUpdate" action="CallGameEvent" event="zztong_check_jackal" allow_client_call="true"/>
+            <triggered_effect trigger="onSelfBuffUpdate" action="CallGameEvent" event="zztong_check_ravenswood" allow_client_call="true"/>
+        </effect_group>
+    </append>
+
+    <append xpath="/buffs">
+        <buff name="buffZZTongAtBartertown" hidden="true">
+            <stack_type value="ignore"/>
+            <duration value="1"/>
+            <effect_group>
+                <triggered_effect trigger="onSelfBuffStart" action="AwardChallenge" challenge_stat="zztongSeenBartertown" count="1"/>
+            </effect_group>
+        </buff>
+
+        <buff name="buffZZTongAtCemetery" hidden="true">
+            <stack_type value="ignore"/>
+            <duration value="1"/>
+            <effect_group>
+                <triggered_effect trigger="onSelfBuffStart" action="AwardChallenge" challenge_stat="zztongSeenCemetery" count="1"/>
+            </effect_group>
+        </buff>
+
+        <buff name="buffZZTongAtGhostTown" hidden="true">
+            <stack_type value="ignore"/>
+            <duration value="1"/>
+            <effect_group>
+                <triggered_effect trigger="onSelfBuffStart" action="AwardChallenge" challenge_stat="zztongSeenGhostTown" count="1"/>
+            </effect_group>
+        </buff>
+
+        <buff name="buffZZTongAtJackal" hidden="true">
+            <stack_type value="ignore"/>
+            <duration value="1"/>
+            <effect_group>
+                <triggered_effect trigger="onSelfBuffStart" action="AwardChallenge" challenge_stat="zztongSeenJackal" count="1"/>
+            </effect_group>
+        </buff>
+
+        <buff name="buffZZTongAtRavenswood" hidden="true">
+            <stack_type value="ignore"/>
+            <duration value="1"/>
+            <effect_group>
+                <triggered_effect trigger="onSelfBuffStart" action="AwardChallenge" challenge_stat="zztongSeenRavenswood" count="1"/>
+            </effect_group>
+        </buff>
+    </append>
+</buffs>

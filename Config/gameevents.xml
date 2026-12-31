@@ -1,5 +1,10 @@
 <gameevents>
     <append xpath="/gameevents">
+
+        <!-- **********************************************************
+            Local Color Challenges...
+        *********************************************************** -->
+
         <action_sequence name="zztong_reward_50xp">
             <property name="allow_user_trigger" value="false"/>
             <property name="action_type" value="Game"/>
@@ -26,5 +31,72 @@
         <action_sequence name="zztong_reward_notes3" template="challenge_group_reward_homesteading">
             <variable name="quest" value="zztong_quest_notes3"/>
         </action_sequence>
+
+        <!-- **********************************************************
+            Landmark Challenges...
+        *********************************************************** -->
+
+        <action_sequence name="zztong_check_bartertown">
+            <property name="action_type" value="Game"/>
+            <requirement class="InPOI">
+                <property name="name" value="zztong_bartertown_trader_01"/>
+            </requirement>
+            <action class="AddBuff">
+                <property name="buff_name" value="buffZZTongAtBartertown"/>
+            </action>
+        </action_sequence>
+
+        <action_sequence name="zztong_check_cemetery">
+            <property name="action_type" value="Game"/>
+            <requirement class="InPOI">
+                <property name="name" value="part_zztong_landmark_cemetery_01"/>
+            </requirement>
+            <action class="AddBuff">
+                <property name="buff_name" value="buffZZTongAtCemetery"/>
+            </action>
+        </action_sequence>
+
+        <action_sequence name="zztong_check_ghosttown">
+            <property name="action_type" value="Game"/>
+            <requirement class="InPOI">
+                <property name="name" value="part_zztong_landmark_ghosttown_01"/>
+            </requirement>
+            <action class="AddBuff">
+                <property name="buff_name" value="buffZZTongAtGhostTown"/>
+            </action>
+        </action_sequence>
+
+        <action_sequence name="zztong_check_jackal">
+            <property name="action_type" value="Game"/>
+            <requirement class="InPOI">
+                <property name="name" value="zztong_jackal_cabin_01"/>
+            </requirement>
+            <action class="AddBuff">
+                <property name="buff_name" value="buffZZTongAtJackal"/>
+            </action>
+        </action_sequence>
+
+        <action_sequence name="zztong_check_ravenswood">
+            <property name="action_type" value="Game"/>
+            <requirement class="InPOI">
+                <property name="name" value="part_zztong_landmark_ravenswood_01"/>
+            </requirement>
+            <action class="AddBuff">
+                <property name="buff_name" value="buffZZTongAtRavenswood"/>
+            </action>
+        </action_sequence>
+
+        <action_sequence name="zztong_reward_landmarks" template="challenge_group_reward_homesteading">
+            <variable name="quest" value="zztong_quest_landmarks"/>
+        </action_sequence>
+
+        <!-- **********************************************************
+            Curiousities
+        *********************************************************** -->
+
+        <action_sequence name="zztong_reward_antiquity" template="challenge_group_reward_homesteading">
+            <variable name="quest" value="zztong_quest_antiquity"/>
+        </action_sequence>
+
     </append>
 </gameevents>

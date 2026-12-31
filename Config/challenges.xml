@@ -1,6 +1,11 @@
 <challenges>
     <append xpath="/challenges">
-        <challenge_category name="zztong" title_key="xuiZZTong" icon="ui_game_symbol_book"/>
+
+        <!-- ***********************************************************
+            Local Color Challenges...
+        ************************************************************ -->
+        
+        <challenge_category name="zztong" title_key="xuiZZTong1" icon="ui_game_symbol_book"/>
 
         <challenge_group category="zztong" name="zztongAds1" title_key="zztongGroupAds1" reward_text_key="zztongReward400" reward_event="zztong_reward_ads1"/>
         <challenge_group category="zztong" name="zztongAds2" title_key="zztongGroupAds2" reward_text_key="zztongReward400" reward_event="zztong_reward_ads2"/>
@@ -70,5 +75,45 @@
         <challenge name="zztongChNote23" title_key="zztongNote23" group="zztongNotes3" icon="ui_game_symbol_book" short_description_key="zztongChShort" description_key="zztongChDesc" reward_text_key="zztongXp50" reward_event="zztong_reward_50xp"><objective type="Gather" item="zztongNote23" count="1"/></challenge>
         <challenge name="zztongChNote24" title_key="zztongNote24" group="zztongNotes3" icon="ui_game_symbol_book" short_description_key="zztongChShort" description_key="zztongChDesc" reward_text_key="zztongXp50" reward_event="zztong_reward_50xp"><objective type="Gather" item="zztongNote24" count="1"/></challenge>
         <challenge name="zztongChNote25" title_key="zztongNote25" group="zztongNotes3" icon="ui_game_symbol_book" short_description_key="zztongChShort" description_key="zztongChDesc" reward_text_key="zztongXp50" reward_event="zztong_reward_50xp"><objective type="Gather" item="zztongNote25" count="1"/></challenge>
+
+        <!-- ***********************************************************
+            Landmark Challenges...
+        ************************************************************ -->
+        
+
+        <challenge_category name="zztongLandmarks" title_key="xuiZZTong2" icon="ui_game_symbol_map_house"/>
+
+        <challenge_group category="zztongLandmarks" name="zztongSettlements" title_key="zztongGroupSettlements" reward_text_key="zztongLandmarkReward" reward_event="zztong_reward_landmarks"/>
+
+        <challenge name="zztongChSeeBartertown" title_key="zztongSeeBartertown" group="zztongSettlements" icon="ui_game_symbol_map_house" short_description_key="zztongSeeBartertownShort" description_key="zztongSeeBartertownDesc">
+            <objective type="ChallengeStatAwarded" challenge_stat="zztongSeenBartertown" count="1" stat_text_key="zztongSeeBartertownShort"/>
+        </challenge>
+
+        <challenge name="zztongChSeeCemetery" title_key="zztongSeeCemetery" group="zztongSettlements" icon="ui_game_symbol_map_house" short_description_key="zztongSeeCemeteryShort" description_key="zztongSeeCemeteryDesc">
+            <objective type="ChallengeStatAwarded" challenge_stat="zztongSeenCemetery" count="1" stat_text_key="zztongSeeCemeteryShort"/>
+        </challenge>
+
+        <challenge name="zztongChSeeGhostTown" title_key="zztongSeeGhostTown" group="zztongSettlements" icon="ui_game_symbol_map_house" short_description_key="zztongSeeGhostTownShort" description_key="zztongSeeGhostTownDesc">
+            <objective type="ChallengeStatAwarded" challenge_stat="zztongSeenGhostTown" count="1" stat_text_key="zztongSeeGhostTownShort"/>
+        </challenge>
+
+        <challenge name="zztongChSeeJackal" title_key="zztongSeeJackal" group="zztongSettlements" icon="ui_game_symbol_map_house" short_description_key="zztongSeeJackalShort" description_key="zztongSeeJackalDesc">
+            <objective type="ChallengeStatAwarded" challenge_stat="zztongSeenJackal" count="1" stat_text_key="zztongSeeJackalShort"/>
+        </challenge>
+
+        <challenge name="zztongChSeeRavenswood" title_key="zztongSeeRavenswood" group="zztongSettlements" icon="ui_game_symbol_map_house" short_description_key="zztongSeeRavenswoodShort" description_key="zztongSeeRavenswoodDesc">
+            <objective type="ChallengeStatAwarded" challenge_stat="zztongSeenRavenswood" count="1" stat_text_key="zztongSeeRavenswoodShort"/>
+        </challenge>
+
+        <!-- ***********************************************************
+            Curiosities...
+        ************************************************************ -->
+        
+        <challenge_group category="zztongLandmarks" name="zztongCuriosities" title_key="zztongGroupCuriosities"/>
+
+        <challenge name="zztongChAntiquity" title_key="zztongAntiquity" group="zztongCuriosities" icon="ui_game_symbol_hammer" short_description_key="zztongAntiquityShort" description_key="zztongAntiquityDesc" reward_text_key="zztongAntiquityReward" reward_event="zztong_reward_antiquity">
+            <objective type="Gather" item="meleeToolRepairT0TazasStoneAxe" count="1"/>
+        </challenge>
+
     </append>
 </challenges>

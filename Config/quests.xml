@@ -55,6 +55,50 @@
         </quest>
 
         <!-- **********************************************************
+            Landmarks Quest...
+        *********************************************************** -->
+
+        <quest id="zztong_quest_landmarks" template="challengegroup_reward_homesteading">
+            <variable name="name" value="zztongGroupSettlements"/>
+            <variable name="subtitle" value="zztongGroupSettlements"/>
+            <variable name="description" value="zztongLandmarkDone"/>
+            <variable name="completion" value="zztongLandmarkDone"/>
+            <reward type="Exp" value="1000"/>
+            <reward type="Item" id="questRewardT1SkillMagazineBundle" ischosen="true" isfixed="true" value="1"/>
+        </quest>
+
+        <!-- **********************************************************
+            Putting Note and Ad Challenges in place...
+        *********************************************************** -->
+
+        <quest id="zztong_quest_antiquity">
+            <property name="name_key" value="zztongAntiquity"/>
+            <property name="subtitle_key" value="zztongAntiquity"/>
+            <property name="description_key" value="zztongAntiquityQuest"/>
+            <property name="icon" value="ui_game_symbol_challenge"/>
+            <property name="repeatable" value="true"/>
+            <property name="category_key" value="challenge"/>
+            <property name="add_to_tier_complete" value="false"/>
+            <property name="difficulty_tier" value="0"/>
+            <property name="allow_remove" value="false"/>
+            <property name="completiontype" value="TurnIn"/>
+            <property name="completion_key" value="zztongAntiquityDone"/>
+
+            <objective type="Fetch" id="meleeToolRepairT0TazasStoneAxe" value="1" phase="1"/>
+
+            <objective type="ReturnToNPC">
+                <property name="phase" value="2"/>
+                <property name="nav_object" value="return_to_trader"/>
+            </objective>
+            <objective type="InteractWithNPC">
+                <property name="phase" value="2"/>
+                <property name="nav_object" value="return_to_trader"/>
+            </objective>
+
+            <reward type="Item" id="casinoCoin" value="5000"/>
+        </quest>
+
+        <!-- **********************************************************
             Immortalizing Myself With A Quest. Mourn Me, LOL.
         *********************************************************** -->
 
