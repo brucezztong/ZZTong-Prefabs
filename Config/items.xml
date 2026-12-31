@@ -269,5 +269,469 @@
             <property name="DescriptionKey" value="zztongNote25Desc"/>
         </item>
 
+
+        <!-- *** Taza's curiosities -->
+        <item name="zztongTazasStoneSpear">
+            <property name="Extends" value="meleeWpnSpearT0StoneSpear"/>
+            <property name="CustomIcon" value="meleeWpnSpearT0StoneSpear"/>
+            <property name="CustomIconTint" value="ffb0b0"/>
+            <property name="DescriptionKey" value="zztongTazasStoneSpearDesc"/>
+            <property name="SellableToTrader" value="false"/>
+
+	<stats>
+		<!-- Base_Random_Roll -->
+		<stat name="EntityDamage"			value="0,0,1,0,.1"/>
+		<stat name="BlockDamage" 			value="0,0,1,0,.1"/>
+		<stat name="AttacksPerMinute" 		value="0,0,1,0,.02"/>
+		<stat name="StaminaLoss" 			value="0,0,1,-.01,0"/>
+		<stat name="DegradationMax" 		value="0,0,1,0,.1"/>
+		<!-- Q1_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="1,0,.3,.1,.5"/>
+		<stat name="BlockDamage" 			value="1,0,.3,.1,.5"/>
+		<stat name="AttacksPerMinute" 		value="1,0,.3,.02,.1"/>
+		<stat name="StaminaLoss" 			value="1,0,.3,-.5,-.1"/>
+		<stat name="DegradationMax" 		value="1,0,.3,.1,.5"/>
+		<!-- Q2_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="2,10,.3,.1,.5"/>
+		<stat name="BlockDamage" 			value="2,10,.3,.1,.5"/>
+		<stat name="AttacksPerMinute" 		value="2,10,.3,.02,.1"/>
+		<stat name="StaminaLoss" 			value="2,10,.3,-.5,-.1"/>
+		<stat name="DegradationMax" 		value="2,10,.3,.1,.5"/>
+		<!-- Q3_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="3,11,.3,.1,.5"/>
+		<stat name="BlockDamage" 			value="3,11,.3,.1,.5"/>
+		<stat name="AttacksPerMinute" 		value="3,11,.3,.02,.1"/>
+		<stat name="StaminaLoss" 			value="3,11,.3,-.5,-.1"/>
+		<stat name="DegradationMax" 		value="3,11,.3,.1,.5"/>
+		<!-- Q4_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="4,12,.3,.1,.5"/>
+		<stat name="BlockDamage" 			value="4,12,.3,.1,.5"/>
+		<stat name="AttacksPerMinute" 		value="4,12,.3,.02,.1"/>
+		<stat name="StaminaLoss" 			value="4,12,.3,-.5,-.1"/>
+		<stat name="DegradationMax" 		value="4,12,.3,.1,.5"/>
+		<!-- Q5_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="5,14,.3,.1,.5"/>
+		<stat name="BlockDamage" 			value="5,14,.3,.1,.5"/>
+		<stat name="AttacksPerMinute" 		value="5,14,.3,.02,.1"/>
+		<stat name="StaminaLoss" 			value="5,14,.3,-.5,-.1"/>
+		<stat name="DegradationMax" 		value="5,14,.3,.1,.5"/>
+		<!-- Q6_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="6,16,.3,.1,.5"/>
+		<stat name="BlockDamage" 			value="6,16,.3,.1,.5"/>
+		<stat name="AttacksPerMinute" 		value="6,16,.3,.02,.1"/>
+		<stat name="StaminaLoss" 			value="6,16,.3,-.5,-.1"/>
+		<stat name="DegradationMax" 		value="6,16,.3,.1,.5"/>
+		<!-- Q6_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="6,20,.3,.5,.7"/>
+		<stat name="BlockDamage" 			value="6,20,.3,.5,.7"/>
+		<stat name="AttacksPerMinute" 		value="6,20,.3,.1,.2"/>
+		<stat name="StaminaLoss" 			value="6,20,.3,-.1,-.05"/>
+		<stat name="DegradationMax" 		value="6,20,.3,.5,.7"/>
+	</stats>
+	<effect_group name="zztongTazasStoneSpear">
+		<passive_effect name="TargetArmor" operation="perc_add" value="-.3" tags="perkJavelinMaster"/>
+		<display_value name="dTargetArmor" value="-.3"/>
+		<passive_effect name="AttacksPerMinute" operation="base_set" value="55" tags="perkJavelinMaster,perkFlurryOfPerception"/>
+		<passive_effect name="StaminaLoss" operation="base_set" value="18.5" tags="primary"/>
+		<passive_effect name="DegradationMax" operation="base_set" value="100,200" tier="1,6" tags="perkJavelinMaster"/>
+		<passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="perkJavelinMaster"/>
+		<passive_effect name="BlockRange" operation="base_set" value="3.5" tags="perkJavelinMaster"/>
+		<passive_effect name="ModSlots" operation="base_set" value="1,1,1,2,2,3" tier="1,2,3,4,5,6"/>
+		<passive_effect name="ModPowerBonus" operation="perc_add" value=".10" tags="EntityDamage,BlockDamage"/>
+		<passive_effect name="ModPowerBonus" operation="base_add" value="300" tags="EconomicValue"/>
+		<passive_effect name="EntityDamage" operation="base_set" value="12" tags="perkJavelinMaster"/> <!-- meleeWpnSpearT0StoneSpear -->
+		<passive_effect name="EntityDamage" operation="perc_add" value=".1,.5" tier="2,6" tags="perkJavelinMaster"/> <!-- tier bonus -->
+		<passive_effect name="BlockDamage" operation="base_set" value="5" tags="perkJavelinMaster"/>
+		<passive_effect name="BlockDamage" operation="perc_add" value=".1,.5" tier="2,6" tags="perkJavelinMaster"/> <!-- tier bonus -->
+		<passive_effect name="DamageModifier" operation="perc_add" value="-.8" tags="wood"/>
+		<passive_effect name="DamageModifier" operation="perc_add" value="-.9" tags="stone"/>
+		<passive_effect name="DamageModifier" operation="perc_add" value="-.9" tags="metal"/>
+		<!-- <passive_effect name="HarvestCount" operation="base_add" value="-.75" tags="allHarvest"/> -->
+		<passive_effect name="HarvestCount" operation="base_add" value="-.75" tags="allToolsHarvest"/>
+		<passive_effect name="HarvestCount" operation="base_add" value="-.75" tags="oreWoodHarvest"/>
+	</effect_group>
+	<effect_group name="Power Attack">
+		<passive_effect name="EntityDamage" operation="perc_add" value="1" tags="secondary"/>
+		<passive_effect name="BlockDamage" operation="perc_add" value="1" tags="secondary"/>
+		<passive_effect name="StaminaLoss" operation="base_set" value="26.1" tags="secondary"/>
+
+		<passive_effect name="EntityPenetrationCount" operation="base_set" value="1" tags="perkJavelinMaster">
+			<requirement name="ItemHasTags" tags="perkJavelinMaster"/>
+			<requirement name="IsSecondaryAttack"/>
+			<requirement name="ProgressionLevel" progression_name="perkSpearHunter6PenetratingShaft" operation="Equals" value="1"/>
+		</passive_effect>
+
+		<passive_effect name="BlockPenetrationFactor" operation="base_set" value="10000" tags="perkJavelinMaster"/>
+	</effect_group>
+        </item>
+
+        <item name="zztongTazasPrimitiveBow">
+            <property name="Extends" value="gunBowT0PrimitiveBow"/>
+            <property name="CustomIcon" value="gunBowT0PrimitiveBow"/>
+            <property name="CustomIconTint" value="ffb0b0"/>
+            <property name="DescriptionKey" value="zztongTazasPrimitiveBowDesc"/>
+            <property name="SellableToTrader" value="false"/>
+
+	<stats>
+		<!-- Base_Random_Roll -->
+		<stat name="EntityDamage"			value="0,0,1,0,.1"/>
+		<stat name="ProjectileVelocity" 	value="0,0,1,0,.1"/>
+		<stat name="DamageFalloffRange" 	value="0,0,1,0,.1"/>
+		<stat name="DegradationMax" 		value="0,0,1,0,.1"/>
+		<!-- Q1_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="1,0,.3,.1,.5"/>
+		<stat name="ProjectileVelocity" 	value="1,0,.3,.1,.5"/>
+		<stat name="DamageFalloffRange" 	value="1,0,.3,.1,.5"/>
+		<stat name="DegradationMax" 		value="1,0,.3,.1,.5"/>
+		<!-- Q2_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="2,10,.3,.1,.5"/>
+		<stat name="ProjectileVelocity" 	value="2,10,.3,.1,.5"/>
+		<stat name="DamageFalloffRange" 	value="2,10,.3,.1,.5"/>
+		<stat name="DegradationMax" 		value="2,10,.3,.1,.5"/>
+		<!-- Q3_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="3,11,.3,.1,.5"/>
+		<stat name="ProjectileVelocity" 	value="3,11,.3,.1,.5"/>
+		<stat name="DamageFalloffRange" 	value="3,11,.3,.1,.5"/>
+		<stat name="DegradationMax" 		value="3,11,.3,.1,.5"/>
+		<!-- Q4_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="4,12,.3,.1,.5"/>
+		<stat name="ProjectileVelocity" 	value="4,12,.3,.1,.5"/>
+		<stat name="DamageFalloffRange" 	value="4,12,.3,.1,.5"/>
+		<stat name="DegradationMax" 		value="4,12,.3,.1,.5"/>
+		<!-- Q5_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="5,14,.3,.1,.5"/>
+		<stat name="ProjectileVelocity" 	value="5,14,.3,.1,.5"/>
+		<stat name="DamageFalloffRange" 	value="5,14,.3,.1,.5"/>
+		<stat name="DegradationMax" 		value="5,14,.3,.1,.5"/>
+		<!-- Q6_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="6,16,.3,.1,.5"/>
+		<stat name="ProjectileVelocity" 	value="6,16,.3,.1,.5"/>
+		<stat name="DamageFalloffRange" 	value="6,16,.3,.1,.5"/>
+		<stat name="DegradationMax" 		value="6,16,.3,.1,.5"/>
+		<!-- Q6_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="6,20,.3,.5,.7"/>
+		<stat name="ProjectileVelocity" 	value="6,20,.3,.5,1"/>
+		<stat name="DamageFalloffRange" 	value="6,20,.3,.5,.7"/>
+		<stat name="DegradationMax" 		value="6,20,.3,.5,.7"/>
+	</stats>
+	<effect_group name="zztongTazasPrimitiveBow">
+		<passive_effect name="ProjectileVelocity" operation="perc_add" value="-.3" tags="perkArchery"/>
+		<passive_effect name="DamageFalloffRange" operation="base_set" value="20" tags="perkArchery"/>
+		<passive_effect name="MaxRange" operation="base_set" value="100" tags="perkArchery"/>
+		<passive_effect name="MagazineSize" operation="base_set" value="1" tags="perkArchery"/>
+		<passive_effect name="EntityDamage" operation="base_add" value="-5" tags="perkArchery"/> <!-- damage offset -->
+		<passive_effect name="EntityDamage" operation="perc_add" value=".07,.35" tier="2,6" tags="perkArchery"/> <!-- tier bonus -->
+		<passive_effect name="BlockDamage" operation="perc_add" value=".15,.75" tier="2,6" tags="perkArchery"/> <!-- tier bonus -->
+
+		<passive_effect name="SpreadDegreesVertical" operation="base_set" value="2.8" tags="perkArchery"/>
+		<passive_effect name="SpreadDegreesHorizontal" operation="base_set" value="2.8" tags="perkArchery"/>
+		<passive_effect name="SpreadMultiplierAiming" operation="base_set" value=".1" tags="perkArchery"/>
+		<passive_effect name="SpreadMultiplierCrouching" operation="base_set" value=".8" tags="perkArchery"/>
+		<passive_effect name="SpreadMultiplierWalking" operation="base_set" value="1.5" tags="perkArchery"/>
+		<passive_effect name="SpreadMultiplierRunning" operation="base_set" value="2.2" tags="perkArchery"/>
+
+		<passive_effect name="IncrementalSpreadMultiplier" operation="base_set" value="2" tags="perkArchery"/>
+		<passive_effect name="WeaponHandling" operation="base_set" value=".9" tags="perkArchery"/> <!-- crosshair reset speed -->
+
+		<passive_effect name="RoundsPerMinute" operation="base_set" value="75" tags="perkArchery,bowDrawPenalty"/>
+		<passive_effect name="ReloadSpeedMultiplier" operation="base_set" value=".9" tags="perkArchery"/>
+
+		<!-- <passive_effect name="AttacksPerMinute" operation="perc_add" value="15"/> -->
+		<!-- <passive_effect name="AttacksPerMinute" operation="base_set" value="166"/> -->
+		<!-- AttacksPerMinute, RoundsPerMinute do NOT affect bow rate of fire -->
+
+		<passive_effect name="BurstRoundCount" operation="base_set" value="1" tags="perkArchery"/>
+		<passive_effect name="KickDegreesVerticalMin" operation="base_set" value=".5" tags="perkArchery"/>
+		<passive_effect name="KickDegreesVerticalMax" operation="base_set" value=".5" tags="perkArchery"/>
+		<passive_effect name="KickDegreesHorizontalMin" operation="base_set" value="-.2" tags="perkArchery"/>
+		<passive_effect name="KickDegreesHorizontalMax" operation="base_set" value=".2" tags="perkArchery"/>
+
+		<passive_effect name="DegradationMax" operation="base_set" value="100,200" tier="1,6" tags="perkArchery"/>
+		<passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="perkArchery"/>
+		<passive_effect name="ModSlots" operation="base_set" value="1,1,1,2,2,3" tier="1,2,3,4,5,6"/>
+		<passive_effect name="ModPowerBonus" operation="perc_add" value=".10" tags="EntityDamage,BlockDamage"/>
+		<passive_effect name="ModPowerBonus" operation="base_add" value="300" tags="EconomicValue"/>
+	</effect_group>
+	<effect_group name="sneak damage bonus">
+		<requirement name="CVarCompare" cvar="_crouching" operation="Equals" value="1"/>
+		<requirement name="CVarCompare" cvar="_notAlerted" operation="GT" value="0" target="other"/>
+			<passive_effect name="DamageBonus" operation="base_add" value="2"/>
+			<passive_effect name="EntityDamage" operation="perc_add" value="2" tags="perkArchery"/>
+			<display_value name="dEntityDamageSneak" value="2"/>
+	</effect_group>
+        </item>
+
+        <item name="zztongTazasBoneKnife">
+            <property name="Extends" value="meleeWpnBladeT0BoneKnife"/>
+            <property name="CustomIcon" value="meleeWpnBladeT0BoneKnife"/>
+            <property name="CustomIconTint" value="ffb0b0"/>
+            <property name="DescriptionKey" value="zztongTazasBoneKnifeDesc"/>
+            <property name="SellableToTrader" value="false"/>
+
+	<stats>
+		<!-- Base_Random_Roll -->
+		<stat name="EntityDamage"			value="0,0,1,0,.1"/>
+		<stat name="BlockDamage" 			value="0,0,1,0,.1"/>
+		<stat name="AttacksPerMinute" 		value="0,0,1,0,.02"/>
+		<stat name="StaminaLoss" 			value="0,0,1,-.01,0"/>
+		<stat name="DegradationMax" 		value="0,0,1,0,.1"/>
+		<!-- Q1_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="1,0,.3,.1,.5"/>
+		<stat name="BlockDamage" 			value="1,0,.3,.1,.5"/>
+		<stat name="AttacksPerMinute" 		value="1,0,.3,.02,.1"/>
+		<stat name="StaminaLoss" 			value="1,0,.3,-.5,-.1"/>
+		<stat name="DegradationMax" 		value="1,0,.3,.1,.5"/>
+		<!-- Q2_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="2,10,.3,.1,.5"/>
+		<stat name="BlockDamage" 			value="2,10,.3,.1,.5"/>
+		<stat name="AttacksPerMinute" 		value="2,10,.3,.02,.1"/>
+		<stat name="StaminaLoss" 			value="2,10,.3,-.5,-.1"/>
+		<stat name="DegradationMax" 		value="2,10,.3,.1,.5"/>
+		<!-- Q3_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="3,11,.3,.1,.5"/>
+		<stat name="BlockDamage" 			value="3,11,.3,.1,.5"/>
+		<stat name="AttacksPerMinute" 		value="3,11,.3,.02,.1"/>
+		<stat name="StaminaLoss" 			value="3,11,.3,-.5,-.1"/>
+		<stat name="DegradationMax" 		value="3,11,.3,.1,.5"/>
+		<!-- Q4_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="4,12,.3,.1,.5"/>
+		<stat name="BlockDamage" 			value="4,12,.3,.1,.5"/>
+		<stat name="AttacksPerMinute" 		value="4,12,.3,.02,.1"/>
+		<stat name="StaminaLoss" 			value="4,12,.3,-.5,-.1"/>
+		<stat name="DegradationMax" 		value="4,12,.3,.1,.5"/>
+		<!-- Q5_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="5,14,.3,.1,.5"/>
+		<stat name="BlockDamage" 			value="5,14,.3,.1,1"/>
+		<stat name="AttacksPerMinute" 		value="5,14,.3,.02,.1"/>
+		<stat name="StaminaLoss" 			value="5,14,.3,-.5,-.1"/>
+		<stat name="DegradationMax" 		value="5,14,.3,.1,.5"/>
+		<!-- Q6_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="6,16,.3,.1,.5"/>
+		<stat name="BlockDamage" 			value="6,16,.3,.1,1"/>
+		<stat name="AttacksPerMinute" 		value="6,16,.3,.02,.1"/>
+		<stat name="StaminaLoss" 			value="6,16,.3,-.5,-.1"/>
+		<stat name="DegradationMax" 		value="6,16,.3,.1,.5"/>
+		<!-- Q6_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="6,20,.3,.1,.5"/>
+		<stat name="BlockDamage" 			value="6,20,.3,.1,1"/>
+		<stat name="AttacksPerMinute" 		value="6,20,.3,.04,.05"/>
+		<stat name="StaminaLoss" 			value="6,20,.3,-.5,-.4"/>
+		<stat name="DegradationMax" 		value="6,20,.3,.1,.5"/>
+	</stats>
+	<effect_group name="zztongTazasBoneKnife">
+		<passive_effect name="AttacksPerMinute" operation="base_set" value="120" tags="perkDeepCuts,perkFlurryOfAgility"/>
+		<passive_effect name="StaminaLoss" operation="base_set" value="7.3" tags="primary"/>
+		<passive_effect name="DegradationMax" operation="base_set" value="250,500" tier="1,6" tags="perkDeepCuts"/>
+		<passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="perkDeepCuts"/>
+		<passive_effect name="MaxRange" operation="base_set" value="2.0" tags="perkDeepCuts"/>
+		<passive_effect name="BlockRange" operation="base_set" value="2.5" tags="perkDeepCuts"/>
+		<passive_effect name="ModSlots" operation="base_set" value="1,1,1,2,2,3" tier="1,2,3,4,5,6"/>
+		<passive_effect name="ModPowerBonus" operation="perc_add" value=".10" tags="EntityDamage,BlockDamage"/>
+		<passive_effect name="ModPowerBonus" operation="base_add" value="300" tags="EconomicValue"/>
+		<passive_effect name="EntityDamage" operation="base_set" value="5" tags="perkDeepCuts,knife"/> <!-- meleeWpnBladeT0BoneKnife -->
+		<passive_effect name="EntityDamage" operation="perc_add" value=".1,.5" tier="2,6" tags="perkDeepCuts"/> <!-- tier bonus -->
+		<passive_effect name="BlockDamage" operation="base_set" value="4" tags="perkDeepCuts"/>
+		<passive_effect name="BlockDamage" operation="perc_add" value=".1,.5" tier="2,6" tags="perkDeepCuts"/> <!-- tier bonus -->
+		<passive_effect name="DamageModifier" operation="perc_add" value="-.8" tags="earth"/>
+		<passive_effect name="DamageModifier" operation="perc_add" value="-.8" tags="stone"/>
+		<passive_effect name="DamageModifier" operation="perc_add" value="-.8" tags="metal"/>
+		<passive_effect name="DamageModifier" operation="perc_add" value=".6" tags="organic"/>
+		<passive_effect name="HarvestCount" operation="base_set" value="1" tags="butcherHarvest"/>
+	</effect_group>
+	<effect_group name="Power Attack">
+		<passive_effect name="EntityDamage" operation="base_add" value="5.1" tags="secondary"/>
+		<passive_effect name="EntityDamage" operation="perc_add" value="1" tags="secondary"/>
+		<passive_effect name="BlockDamage" operation="perc_add" value="1" tags="secondary"/>
+		<passive_effect name="AttacksPerMinute" operation="base_add" value="-60" tags="secondary"/>
+		<passive_effect name="StaminaLoss" operation="base_set" value="10.9" tags="secondary"/> <!-- using perc_add here increases StaminaOT for no obvious reason -->
+	</effect_group>
+	<effect_group name="sneak damage bonus">
+		<requirement name="CVarCompare" cvar="_crouching" operation="Equals" value="1"/>
+		<requirement name="CVarCompare" cvar="_notAlerted" operation="GT" value="0" target="other"/>
+			<passive_effect name="DamageBonus" operation="base_add" value="4"/>
+			<passive_effect name="EntityDamage" operation="perc_add" value="4" tags="perkDeepCuts"/>
+			<display_value name="dEntityDamageSneak" value="4"/>
+	</effect_group>
+        </item>
+
+        <item name="zztongTazasStoneShovel">
+            <property name="Extends" value="meleeToolShovelT0StoneShovel"/>
+            <property name="CustomIcon" value="meleeToolShovelT0StoneShovel"/>
+            <property name="CustomIconTint" value="ffb0b0"/>
+            <property name="DescriptionKey" value="zztongTazasStoneShovelDesc"/>
+            <property name="SellableToTrader" value="false"/>
+
+	<stats>
+		<!-- Base_Random_Roll -->
+		<stat name="EntityDamage"			value="0,0,1,0,.1"/>
+		<stat name="BlockDamage" 			value="0,0,1,0,.1"/>
+		<stat name="AttacksPerMinute" 		value="0,0,1,0,.02"/>
+		<stat name="StaminaLoss" 			value="0,0,1,-.1,0"/>
+		<stat name="DegradationMax" 		value="0,0,1,0,.1"/>
+		<!-- Q1_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="1,0,.3,.1,.5"/>
+		<stat name="BlockDamage" 			value="1,0,.3,.1,.5"/>
+		<stat name="AttacksPerMinute" 		value="1,0,.3,.02,.1"/>
+		<stat name="StaminaLoss" 			value="1,0,.3,-.5,-.1"/>
+		<stat name="DegradationMax" 		value="1,0,.3,.1,.5"/>
+		<!-- Q2_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="2,10,.3,.1,.5"/>
+		<stat name="BlockDamage" 			value="2,10,.3,.1,.5"/>
+		<stat name="AttacksPerMinute" 		value="2,10,.3,.02,.1"/>
+		<stat name="StaminaLoss" 			value="2,10,.3,-.5,-.1"/>
+		<stat name="DegradationMax" 		value="2,10,.3,.1,.5"/>
+		<!-- Q3_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="3,11,.3,.1,.5"/>
+		<stat name="BlockDamage" 			value="3,11,.3,.1,.5"/>
+		<stat name="AttacksPerMinute" 		value="3,11,.3,.02,.1"/>
+		<stat name="StaminaLoss" 			value="3,11,.3,-.5,-.1"/>
+		<stat name="DegradationMax" 		value="3,11,.3,.1,.5"/>
+		<!-- Q4_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="4,12,.3,.1,.5"/>
+		<stat name="BlockDamage" 			value="4,12,.3,.1,.5"/>
+		<stat name="AttacksPerMinute" 		value="4,12,.3,.02,.1"/>
+		<stat name="StaminaLoss" 			value="4,12,.3,-.5,-.1"/>
+		<stat name="DegradationMax" 		value="4,12,.3,.1,.5"/>
+		<!-- Q5_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="5,14,.3,.1,.5"/>
+		<stat name="BlockDamage" 			value="5,14,.3,.1,1"/>
+		<stat name="AttacksPerMinute" 		value="5,14,.3,.02,.1"/>
+		<stat name="StaminaLoss" 			value="5,14,.3,-.5,-.1"/>
+		<stat name="DegradationMax" 		value="5,14,.3,.1,.5"/>
+		<!-- Q6_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="6,16,.3,.1,.5"/>
+		<stat name="BlockDamage" 			value="6,16,.3,.1,1"/>
+		<stat name="AttacksPerMinute" 		value="6,16,.3,.02,.1"/>
+		<stat name="StaminaLoss" 			value="6,16,.3,-.5,-.1"/>
+		<stat name="DegradationMax" 		value="6,16,.3,.1,.5"/>
+		<!-- Q6_Boosted_Rolls -->
+		<stat name="EntityDamage" 			value="6,20,.3,.1,.5"/>
+		<stat name="BlockDamage" 			value="6,20,.3,.1,1"/>
+		<stat name="AttacksPerMinute" 		value="6,20,.3,.04,.05"/>
+		<stat name="StaminaLoss" 			value="6,20,.3,-.5,-.4"/>
+		<stat name="DegradationMax" 		value="6,20,.3,.1,.5"/>
+	</stats>
+	<effect_group name="zztongTazasStoneShovel">
+		<passive_effect name="AttacksPerMinute" operation="base_set" value="50" tags="perkMiner69r"/>
+		<passive_effect name="StaminaLoss" operation="base_set" value="16.2" tags="primary"/>
+		<passive_effect name="DegradationMax" operation="base_set" value="250,500" tier="1,6" tags="perkMiner69r"/>
+		<passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="perkMiner69r"/>
+		<passive_effect name="MaxRange" operation="base_set" value="2.6" tags="perkMiner69r"/>
+		<passive_effect name="BlockRange" operation="base_set" value="3.5" tags="perkMiner69r"/>
+		<passive_effect name="ModSlots" operation="base_set" value="1,1,1,2,2,3" tier="1,2,3,4,5,6"/>
+		<passive_effect name="ModPowerBonus" operation="perc_add" value=".10" tags="EntityDamage,BlockDamage"/>
+		<passive_effect name="ModPowerBonus" operation="base_add" value="300" tags="EconomicValue"/>
+		<passive_effect name="EntityDamage" operation="base_set" value="9" tags="perkMiner69r"/>
+		<passive_effect name="EntityDamage" operation="perc_add" value=".1,.5" tier="2,6" tags="perkMiner69r"/> <!-- tier bonus -->
+		<passive_effect name="BlockDamage" operation="base_set" value="38" tags="perkMiner69r"/>
+		<passive_effect name="BlockDamage" operation="perc_add" value=".1,.5" tier="2,6" tags="perkMiner69r"/> <!-- tier bonus -->
+		<passive_effect name="DamageModifier" operation="perc_add" value="-.7" tags="wood"/>
+		<passive_effect name="DamageModifier" operation="perc_add" value="-.8" tags="stone"/>
+		<passive_effect name="DamageModifier" operation="perc_add" value="-.8" tags="metal"/>
+	</effect_group>
+	<effect_group name="Power Attack">
+		<passive_effect name="EntityDamage" operation="perc_add" value="1.25" tags="secondary"/>
+		<passive_effect name="BlockDamage" operation="perc_add" value="1.25" tags="secondary"/>
+		<passive_effect name="StaminaLoss" operation="base_set" value="32.5" tags="secondary"/>
+	</effect_group>
+	<effect_group>
+		<triggered_effect trigger="onSelfEquipStart" action="ModifyCVar" cvar="$minerNatHealing" operation="set" value="1">
+			<requirement name="ProgressionLevel" progression_name="perkStrengthMastery" operation="GTE" value="1"/>
+			<requirement name="!HasBuff" buff="buffLegSplinted,buffLegCast,buffArmSplinted,buffArmCast"/>
+		</triggered_effect>
+		<triggered_effect trigger="onSelfEquipStart" action="ModifyCVar" cvar="$minerHealing" operation="set" value=".5">
+			<requirement name="ProgressionLevel" progression_name="perkStrengthMastery" operation="GTE" value="1"/>
+		</triggered_effect>
+		<!-- Reduce treatedAbrasionCounter when holding mining tools -->
+			<triggered_effect trigger="onSelfEquipStart" action="ModifyCVar" cvar="$treatedAbrasionCounter" operation="multiply" value="@$minerHealing">
+				<requirement name="CVarCompare" cvar="$minerHealing" operation="GT" value="0"/>
+				<requirement name="CVarCompare" cvar="$minerFlag" operation="LTE" value="0"/>
+			</triggered_effect>
+		<!-- Set a check flag when holding -->
+			<triggered_effect trigger="onSelfEquipStart" action="ModifyCVar" cvar="$minerCheck" operation="set" value="1">
+				<requirement name="CVarCompare" cvar="$minerHealing" operation="GT" value="0"/>
+				<requirement name="CVarCompare" cvar="$minerCheck" operation="LTE" value="0"/>
+			</triggered_effect>
+		<triggered_effect trigger="onSelfEquipStop" action="RemoveCVar" cvar="$minerHealing,$minerNatHealing,$minerCheck"/>
+
+		<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="$minerNatHealing" operation="set" value="1">
+			<requirement name="ProgressionLevel" progression_name="perkStrengthMastery" operation="GTE" value="1"/>
+			<requirement name="!HasBuff" buff="buffLegSplinted,buffLegCast,buffArmSplinted,buffArmCast"/>
+		</triggered_effect>
+		<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="$minerHealing" operation="set" value=".5">
+			<requirement name="ProgressionLevel" progression_name="perkStrengthMastery" operation="GTE" value="1"/>
+		</triggered_effect>
+		<!-- Reduce treatedAbrasionCounter when holding mining tools -->
+			<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="$treatedAbrasionCounter" operation="multiply" value="@$minerHealing">
+				<requirement name="CVarCompare" cvar="$minerHealing" operation="GT" value="0"/>
+			</triggered_effect>
+		<!-- Set a check flag when holding -->
+			<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="$minerCheck" operation="set" value="1">
+				<requirement name="CVarCompare" cvar="$minerHealing" operation="GT" value="0"/>
+				<requirement name="CVarCompare" cvar="$minerCheck" operation="LTE" value="0"/>
+			</triggered_effect>
+	</effect_group>
+        </item>
+
+        <item name="zztongTazasMagicArrow">
+            <property name="CustomIcon" value="ammoArrowStone"/>
+            <property name="CustomIconTint" value="ffb0b0"/>
+            <property name="Meshfile" value="@:Other/Items/Weapons/Ranged/Bows/Arrows/arrow_stonePrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="HoldType" value="45"/>
+            <property name="HandMeshfile" value="@:Other/Items/Misc/sackPrefab.prefab"/>
+            <property name="Material" value="Mwood"/>
+            <property name="Stacknumber" value="1"/>
+            <property name="SellableToTrader" value="false"/>
+            <property name="DescriptionKey" value="zztongTazasMagicArrowDesc"/>
+        </item>
+
+        <item name="zztongTazasSpiritStone">
+            <property name="CustomIcon" value="resourceRockSmall"/>
+            <property name="CustomIconTint" value="ffb0b0"/>
+            <property name="Meshfile" value="@:Other/Items/Misc/sackPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="HoldType" value="45"/>
+            <property name="Material" value="MresourceRockSmall"/>
+            <property name="Stacknumber" value="1"/>
+            <property name="SellableToTrader" value="false"/>
+            <property name="DescriptionKey" value="zztongTazasSpiritStoneDesc"/>
+        </item>
+
+        <item name="zztongTazasPrimitiveShoes">
+            <property name="CustomIcon" value="armorPrimitiveBoots"/>
+            <property name="CustomIconTint" value="ffb0b0"/>
+            <property name="Meshfile" value="@:Other/Items/Misc/sackPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="HoldType" value="45"/>
+            <property name="Material" value="Mplants"/>
+            <property name="Stacknumber" value="1"/>
+            <property name="SellableToTrader" value="false"/>
+            <property name="DescriptionKey" value="zztongTazasPrimitiveShoesDesc"/>
+        </item>
+
+        <item name="zztongTazasMaize">
+            <property name="CustomIcon" value="foodCropCorn"/>
+            <property name="CustomIconTint" value="ffb0b0"/>
+            <property name="Meshfile" value="@:Other/Items/Misc/sackPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="HoldType" value="45"/>
+            <property name="Material" value="MresourceCrop"/>
+            <property name="Stacknumber" value="1"/>
+            <property name="SellableToTrader" value="false"/>
+            <property name="DescriptionKey" value="zztongTazasMaizeDesc"/>
+        </item>
+
+        <item name="zztongTazasMask">
+            <property name="CustomIcon" value="armorPrimitiveHelmet"/>
+            <property name="CustomIconTint" value="ffb0b0"/>
+            <property name="Meshfile" value="@:Other/Items/Misc/sackPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="HoldType" value="45"/>
+            <property name="Material" value="Mplants"/>
+            <property name="Stacknumber" value="1"/>
+            <property name="SellableToTrader" value="false"/>
+            <property name="DescriptionKey" value="zztongTazasMaskDesc"/>
+        </item>
     </append>
 </items>

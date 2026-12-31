@@ -82,6 +82,7 @@ V4.0.033 (ZZ033)
 * Added river_zztong_06 stamp.
 * Added river_zztong_07 stamp.
 * Added river_zztong_08 stamp.
+* Added 9 more "Taza's" items and a Challenges to find them.
 
 V3.0.032 (ZZ032)
 * Numerous bug fixes that I didn't record. Whoops.

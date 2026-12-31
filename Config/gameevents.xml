@@ -98,5 +98,34 @@
             <variable name="quest" value="zztong_quest_antiquity"/>
         </action_sequence>
 
+
+        <!-- *** Taza's curiosities -->
+        <action_sequence name="zztong_reward_zztongTazasStoneSpear" template="challenge_group_reward_homesteading">
+            <variable name="quest" value="zztong_quest_zztongTazasStoneSpear"/>
+        </action_sequence>
+        <action_sequence name="zztong_reward_zztongTazasPrimitiveBow" template="challenge_group_reward_homesteading">
+            <variable name="quest" value="zztong_quest_zztongTazasPrimitiveBow"/>
+        </action_sequence>
+        <action_sequence name="zztong_reward_zztongTazasBoneKnife" template="challenge_group_reward_homesteading">
+            <variable name="quest" value="zztong_quest_zztongTazasBoneKnife"/>
+        </action_sequence>
+        <action_sequence name="zztong_reward_zztongTazasStoneShovel" template="challenge_group_reward_homesteading">
+            <variable name="quest" value="zztong_quest_zztongTazasStoneShovel"/>
+        </action_sequence>
+        <action_sequence name="zztong_reward_zztongTazasMagicArrow" template="challenge_group_reward_homesteading">
+            <variable name="quest" value="zztong_quest_zztongTazasMagicArrow"/>
+        </action_sequence>
+        <action_sequence name="zztong_reward_zztongTazasSpiritStone" template="challenge_group_reward_homesteading">
+            <variable name="quest" value="zztong_quest_zztongTazasSpiritStone"/>
+        </action_sequence>
+        <action_sequence name="zztong_reward_zztongTazasPrimitiveShoes" template="challenge_group_reward_homesteading">
+            <variable name="quest" value="zztong_quest_zztongTazasPrimitiveShoes"/>
+        </action_sequence>
+        <action_sequence name="zztong_reward_zztongTazasMaize" template="challenge_group_reward_homesteading">
+            <variable name="quest" value="zztong_quest_zztongTazasMaize"/>
+        </action_sequence>
+        <action_sequence name="zztong_reward_zztongTazasMask" template="challenge_group_reward_homesteading">
+            <variable name="quest" value="zztong_quest_zztongTazasMask"/>
+        </action_sequence>
     </append>
 </gameevents>

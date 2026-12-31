@@ -74,7 +74,7 @@
         <quest id="zztong_quest_antiquity">
             <property name="name_key" value="zztongAntiquity"/>
             <property name="subtitle_key" value="zztongAntiquity"/>
-            <property name="description_key" value="zztongAntiquityQuest"/>
+            <property name="description_key" value="zztongTazaQuest"/>
             <property name="icon" value="ui_game_symbol_challenge"/>
             <property name="repeatable" value="true"/>
             <property name="category_key" value="challenge"/>
@@ -122,6 +122,215 @@
                 <property name="blocks_per_reduction" value="10"/>
                 <property name="radius_reduction_sound" value="ui_radius_shrink"/>
             </objective>
+        </quest>
+
+        <!-- *** Taza's curiosities -->
+        <quest id="zztong_quest_zztongTazasStoneSpear">
+            <property name="name_key" value="zztongFindTazasStoneSpear"/>
+            <property name="subtitle_key" value="zztongFindTazasStoneSpear"/>
+            <property name="description_key" value="zztongTazaQuest"/>
+            <property name="icon" value="ui_game_symbol_challenge"/>
+            <property name="repeatable" value="true"/>
+            <property name="category_key" value="challenge"/>
+            <property name="add_to_tier_complete" value="false"/>
+            <property name="difficulty_tier" value="0"/>
+            <property name="allow_remove" value="false"/>
+            <property name="completiontype" value="TurnIn"/>
+            <property name="completion_key" value="zztongAntiquityDone"/>
+            <objective type="Fetch" id="zztongTazasStoneSpear" value="1" phase="1"/>
+            <objective type="ReturnToNPC">
+                <property name="phase" value="2"/>
+                <property name="nav_object" value="return_to_trader"/>
+            </objective>
+            <objective type="InteractWithNPC">
+                <property name="phase" value="2"/>
+                <property name="nav_object" value="return_to_trader"/>
+            </objective>
+            <reward type="Item" id="casinoCoin" value="2500"/>
+        </quest>
+        <quest id="zztong_quest_zztongTazasPrimitiveBow">
+            <property name="name_key" value="zztongFindTazasPrimitiveBow"/>
+            <property name="subtitle_key" value="zztongFindTazasPrimitiveBow"/>
+            <property name="description_key" value="zztongTazaQuest"/>
+            <property name="icon" value="ui_game_symbol_challenge"/>
+            <property name="repeatable" value="true"/>
+            <property name="category_key" value="challenge"/>
+            <property name="add_to_tier_complete" value="false"/>
+            <property name="difficulty_tier" value="0"/>
+            <property name="allow_remove" value="false"/>
+            <property name="completiontype" value="TurnIn"/>
+            <property name="completion_key" value="zztongAntiquityDone"/>
+            <objective type="Fetch" id="zztongTazasPrimitiveBow" value="1" phase="1"/>
+            <objective type="ReturnToNPC">
+                <property name="phase" value="2"/>
+                <property name="nav_object" value="return_to_trader"/>
+            </objective>
+            <objective type="InteractWithNPC">
+                <property name="phase" value="2"/>
+                <property name="nav_object" value="return_to_trader"/>
+            </objective>
+            <reward type="Item" id="casinoCoin" value="2500"/>
+        </quest>
+        <quest id="zztong_quest_zztongTazasBoneKnife">
+            <property name="name_key" value="zztongFindTazasBoneKnife"/>
+            <property name="subtitle_key" value="zztongFindTazasBoneKnife"/>
+            <property name="description_key" value="zztongTazaQuest"/>
+            <property name="icon" value="ui_game_symbol_challenge"/>
+            <property name="repeatable" value="true"/>
+            <property name="category_key" value="challenge"/>
+            <property name="add_to_tier_complete" value="false"/>
+            <property name="difficulty_tier" value="0"/>
+            <property name="allow_remove" value="false"/>
+            <property name="completiontype" value="TurnIn"/>
+            <property name="completion_key" value="zztongAntiquityDone"/>
+            <objective type="Fetch" id="zztongTazasBoneKnife" value="1" phase="1"/>
+            <objective type="ReturnToNPC">
+                <property name="phase" value="2"/>
+                <property name="nav_object" value="return_to_trader"/>
+            </objective>
+            <objective type="InteractWithNPC">
+                <property name="phase" value="2"/>
+                <property name="nav_object" value="return_to_trader"/>
+            </objective>
+            <reward type="Item" id="casinoCoin" value="2500"/>
+        </quest>
+        <quest id="zztong_quest_zztongTazasStoneShovel">
+            <property name="name_key" value="zztongFindTazasStoneShovel"/>
+            <property name="subtitle_key" value="zztongFindTazasStoneShovel"/>
+            <property name="description_key" value="zztongTazaQuest"/>
+            <property name="icon" value="ui_game_symbol_challenge"/>
+            <property name="repeatable" value="true"/>
+            <property name="category_key" value="challenge"/>
+            <property name="add_to_tier_complete" value="false"/>
+            <property name="difficulty_tier" value="0"/>
+            <property name="allow_remove" value="false"/>
+            <property name="completiontype" value="TurnIn"/>
+            <property name="completion_key" value="zztongAntiquityDone"/>
+            <objective type="Fetch" id="zztongTazasStoneShovel" value="1" phase="1"/>
+            <objective type="ReturnToNPC">
+                <property name="phase" value="2"/>
+                <property name="nav_object" value="return_to_trader"/>
+            </objective>
+            <objective type="InteractWithNPC">
+                <property name="phase" value="2"/>
+                <property name="nav_object" value="return_to_trader"/>
+            </objective>
+            <reward type="Item" id="casinoCoin" value="2500"/>
+        </quest>
+        <quest id="zztong_quest_zztongTazasMagicArrow">
+            <property name="name_key" value="zztongFindTazasMagicArrow"/>
+            <property name="subtitle_key" value="zztongFindTazasMagicArrow"/>
+            <property name="description_key" value="zztongTazaQuest"/>
+            <property name="icon" value="ui_game_symbol_challenge"/>
+            <property name="repeatable" value="true"/>
+            <property name="category_key" value="challenge"/>
+            <property name="add_to_tier_complete" value="false"/>
+            <property name="difficulty_tier" value="0"/>
+            <property name="allow_remove" value="false"/>
+            <property name="completiontype" value="TurnIn"/>
+            <property name="completion_key" value="zztongAntiquityDone"/>
+            <objective type="Fetch" id="zztongTazasMagicArrow" value="1" phase="1"/>
+            <objective type="ReturnToNPC">
+                <property name="phase" value="2"/>
+                <property name="nav_object" value="return_to_trader"/>
+            </objective>
+            <objective type="InteractWithNPC">
+                <property name="phase" value="2"/>
+                <property name="nav_object" value="return_to_trader"/>
+            </objective>
+            <reward type="Item" id="casinoCoin" value="1000"/>
+        </quest>
+        <quest id="zztong_quest_zztongTazasSpiritStone">
+            <property name="name_key" value="zztongFindTazasSpiritStone"/>
+            <property name="subtitle_key" value="zztongFindTazasSpiritStone"/>
+            <property name="description_key" value="zztongTazaQuest"/>
+            <property name="icon" value="ui_game_symbol_challenge"/>
+            <property name="repeatable" value="true"/>
+            <property name="category_key" value="challenge"/>
+            <property name="add_to_tier_complete" value="false"/>
+            <property name="difficulty_tier" value="0"/>
+            <property name="allow_remove" value="false"/>
+            <property name="completiontype" value="TurnIn"/>
+            <property name="completion_key" value="zztongAntiquityDone"/>
+            <objective type="Fetch" id="zztongTazasSpiritStone" value="1" phase="1"/>
+            <objective type="ReturnToNPC">
+                <property name="phase" value="2"/>
+                <property name="nav_object" value="return_to_trader"/>
+            </objective>
+            <objective type="InteractWithNPC">
+                <property name="phase" value="2"/>
+                <property name="nav_object" value="return_to_trader"/>
+            </objective>
+            <reward type="Item" id="casinoCoin" value="1000"/>
+        </quest>
+        <quest id="zztong_quest_zztongTazasPrimitiveShoes">
+            <property name="name_key" value="zztongFindTazasPrimitiveShoes"/>
+            <property name="subtitle_key" value="zztongFindTazasPrimitiveShoes"/>
+            <property name="description_key" value="zztongTazaQuest"/>
+            <property name="icon" value="ui_game_symbol_challenge"/>
+            <property name="repeatable" value="true"/>
+            <property name="category_key" value="challenge"/>
+            <property name="add_to_tier_complete" value="false"/>
+            <property name="difficulty_tier" value="0"/>
+            <property name="allow_remove" value="false"/>
+            <property name="completiontype" value="TurnIn"/>
+            <property name="completion_key" value="zztongAntiquityDone"/>
+            <objective type="Fetch" id="zztongTazasPrimitiveShoes" value="1" phase="1"/>
+            <objective type="ReturnToNPC">
+                <property name="phase" value="2"/>
+                <property name="nav_object" value="return_to_trader"/>
+            </objective>
+            <objective type="InteractWithNPC">
+                <property name="phase" value="2"/>
+                <property name="nav_object" value="return_to_trader"/>
+            </objective>
+            <reward type="Item" id="casinoCoin" value="1000"/>
+        </quest>
+        <quest id="zztong_quest_zztongTazasMaize">
+            <property name="name_key" value="zztongFindTazasMaize"/>
+            <property name="subtitle_key" value="zztongFindTazasMaize"/>
+            <property name="description_key" value="zztongTazaQuest"/>
+            <property name="icon" value="ui_game_symbol_challenge"/>
+            <property name="repeatable" value="true"/>
+            <property name="category_key" value="challenge"/>
+            <property name="add_to_tier_complete" value="false"/>
+            <property name="difficulty_tier" value="0"/>
+            <property name="allow_remove" value="false"/>
+            <property name="completiontype" value="TurnIn"/>
+            <property name="completion_key" value="zztongAntiquityDone"/>
+            <objective type="Fetch" id="zztongTazasMaize" value="1" phase="1"/>
+            <objective type="ReturnToNPC">
+                <property name="phase" value="2"/>
+                <property name="nav_object" value="return_to_trader"/>
+            </objective>
+            <objective type="InteractWithNPC">
+                <property name="phase" value="2"/>
+                <property name="nav_object" value="return_to_trader"/>
+            </objective>
+            <reward type="Item" id="casinoCoin" value="1000"/>
+        </quest>
+        <quest id="zztong_quest_zztongTazasMask">
+            <property name="name_key" value="zztongFindTazasMask"/>
+            <property name="subtitle_key" value="zztongFindTazasMask"/>
+            <property name="description_key" value="zztongTazaQuest"/>
+            <property name="icon" value="ui_game_symbol_challenge"/>
+            <property name="repeatable" value="true"/>
+            <property name="category_key" value="challenge"/>
+            <property name="add_to_tier_complete" value="false"/>
+            <property name="difficulty_tier" value="0"/>
+            <property name="allow_remove" value="false"/>
+            <property name="completiontype" value="TurnIn"/>
+            <property name="completion_key" value="zztongAntiquityDone"/>
+            <objective type="Fetch" id="zztongTazasMask" value="1" phase="1"/>
+            <objective type="ReturnToNPC">
+                <property name="phase" value="2"/>
+                <property name="nav_object" value="return_to_trader"/>
+            </objective>
+            <objective type="InteractWithNPC">
+                <property name="phase" value="2"/>
+                <property name="nav_object" value="return_to_trader"/>
+            </objective>
+            <reward type="Item" id="casinoCoin" value="1000"/>
         </quest>
     </append>
 </quests>

@@ -97,4 +97,27 @@
         <item name="qt_zztong"/>
     </append>
 
+
+    <!-- *** Taza's curiosities -->
+    <insertBefore xpath="/lootcontainers/lootgroup[@name='groupRottenChest']">
+        <lootgroup name="zztongGroupTazas">
+            <item name="zztongTazasStoneSpear"/>
+            <item name="zztongTazasPrimitiveBow"/>
+            <item name="zztongTazasBoneKnife"/>
+            <item name="zztongTazasStoneShovel"/>
+            <item name="zztongTazasMagicArrow"/>
+            <item name="zztongTazasSpiritStone"/>
+            <item name="zztongTazasPrimitiveShoes"/>
+            <item name="zztongTazasMaize"/>
+            <item name="zztongTazasMask"/>
+        </lootgroup>
+    </insertBefore>
+
+    <append xpath="/lootcontainers/lootgroup[@name='groupRottenChest']">
+        <item group="zztongGroupTazas" loot_prob_template="veryLow" force_prob="true"/>
+    </append>
+    <append xpath="/lootcontainers/lootgroup[@name='groupOldWestChest']">
+        <item group="zztongGroupTazas" loot_prob_template="veryLow" force_prob="true"/>
+    </append>
+
 </lootcontainers>

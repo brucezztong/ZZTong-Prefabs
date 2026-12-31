@@ -111,9 +111,38 @@
         
         <challenge_group category="zztongLandmarks" name="zztongCuriosities" title_key="zztongGroupCuriosities"/>
 
-        <challenge name="zztongChAntiquity" title_key="zztongAntiquity" group="zztongCuriosities" icon="ui_game_symbol_hammer" short_description_key="zztongAntiquityShort" description_key="zztongAntiquityDesc" reward_text_key="zztongAntiquityReward" reward_event="zztong_reward_antiquity">
+        <challenge name="zztongChAntiquity" title_key="zztongAntiquity" group="zztongCuriosities" icon="ui_game_symbol_hammer" short_description_key="zztongTazaShort" description_key="zztongTazaDesc" reward_text_key="zztongAntiquityReward" reward_event="zztong_reward_antiquity">
             <objective type="Gather" item="meleeToolRepairT0TazasStoneAxe" count="1"/>
         </challenge>
 
+
+        <!-- *** Taza's curiosities -->
+        <challenge name="zztongChTazasStoneSpear" title_key="zztongFindTazasStoneSpear" group="zztongCuriosities" icon="ui_game_symbol_hammer" short_description_key="zztongTazaShort" description_key="zztongTazaDesc" reward_text_key="zztongTazaReward2500" reward_event="zztong_reward_zztongTazasStoneSpear">
+            <objective type="Gather" item="zztongTazasStoneSpear" count="1"/>
+        </challenge>
+        <challenge name="zztongChTazasPrimitiveBow" title_key="zztongFindTazasPrimitiveBow" group="zztongCuriosities" icon="ui_game_symbol_hammer" short_description_key="zztongTazaShort" description_key="zztongTazaDesc" reward_text_key="zztongTazaReward2500" reward_event="zztong_reward_zztongTazasPrimitiveBow">
+            <objective type="Gather" item="zztongTazasPrimitiveBow" count="1"/>
+        </challenge>
+        <challenge name="zztongChTazasBoneKnife" title_key="zztongFindTazasBoneKnife" group="zztongCuriosities" icon="ui_game_symbol_hammer" short_description_key="zztongTazaShort" description_key="zztongTazaDesc" reward_text_key="zztongTazaReward2500" reward_event="zztong_reward_zztongTazasBoneKnife">
+            <objective type="Gather" item="zztongTazasBoneKnife" count="1"/>
+        </challenge>
+        <challenge name="zztongChTazasStoneShovel" title_key="zztongFindTazasStoneShovel" group="zztongCuriosities" icon="ui_game_symbol_hammer" short_description_key="zztongTazaShort" description_key="zztongTazaDesc" reward_text_key="zztongTazaReward2500" reward_event="zztong_reward_zztongTazasStoneShovel">
+            <objective type="Gather" item="zztongTazasStoneShovel" count="1"/>
+        </challenge>
+        <challenge name="zztongChTazasMagicArrow" title_key="zztongFindTazasMagicArrow" group="zztongCuriosities" icon="ui_game_symbol_hammer" short_description_key="zztongTazaShort" description_key="zztongTazaDesc" reward_text_key="zztongTazaReward1000" reward_event="zztong_reward_zztongTazasMagicArrow">
+            <objective type="Gather" item="zztongTazasMagicArrow" count="1"/>
+        </challenge>
+        <challenge name="zztongChTazasSpiritStone" title_key="zztongFindTazasSpiritStone" group="zztongCuriosities" icon="ui_game_symbol_hammer" short_description_key="zztongTazaShort" description_key="zztongTazaDesc" reward_text_key="zztongTazaReward1000" reward_event="zztong_reward_zztongTazasSpiritStone">
+            <objective type="Gather" item="zztongTazasSpiritStone" count="1"/>
+        </challenge>
+        <challenge name="zztongChTazasPrimitiveShoes" title_key="zztongFindTazasPrimitiveShoes" group="zztongCuriosities" icon="ui_game_symbol_hammer" short_description_key="zztongTazaShort" description_key="zztongTazaDesc" reward_text_key="zztongTazaReward1000" reward_event="zztong_reward_zztongTazasPrimitiveShoes">
+            <objective type="Gather" item="zztongTazasPrimitiveShoes" count="1"/>
+        </challenge>
+        <challenge name="zztongChTazasMaize" title_key="zztongFindTazasMaize" group="zztongCuriosities" icon="ui_game_symbol_hammer" short_description_key="zztongTazaShort" description_key="zztongTazaDesc" reward_text_key="zztongTazaReward1000" reward_event="zztong_reward_zztongTazasMaize">
+            <objective type="Gather" item="zztongTazasMaize" count="1"/>
+        </challenge>
+        <challenge name="zztongChTazasMask" title_key="zztongFindTazasMask" group="zztongCuriosities" icon="ui_game_symbol_hammer" short_description_key="zztongTazaShort" description_key="zztongTazaDesc" reward_text_key="zztongTazaReward1000" reward_event="zztong_reward_zztongTazasMask">
+            <objective type="Gather" item="zztongTazasMask" count="1"/>
+        </challenge>
     </append>
 </challenges>
