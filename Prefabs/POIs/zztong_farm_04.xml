@@ -12,7 +12,7 @@
   <property name="Zoning" value="none" />
   <property name="YOffset" value="-5" />
   <property name="PrefabSize" value="60, 24, 60" />
-  <property name="Tags" value="countryresidential, rural" />
+  <property name="Tags" value="rural" />
   <property name="POIMarkerSize" value="6, 13, 3#2, 3, 2#2, 3, 2#7, 7, 7#7, 7, 7#6, 13, 1" />
   <property name="POIMarkerStart" value="19, 4, -3#20, 5, 55#24, 5, 55#27, 1, 29#27, 1, 29#19, 4, -1" />
   <property name="POIMarkerGroup" value="drive1,ev1,ev2,storm,storm,drive2" />

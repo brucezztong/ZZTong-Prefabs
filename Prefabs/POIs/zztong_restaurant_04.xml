@@ -19,15 +19,15 @@
   <property name="SleeperVolumeFlags" value="4,0,0,0" />
   <property name="SleeperVolumeTriggeredBy" value=" # # # " />
   <property name="EditorGroups" value="rural" />
-  <property name="POIMarkerSize" value="1, 2, 1#3, 1, 1#13, 15, 6#2, 1, 1#3, 1, 1#3, 1, 1#1, 1, 1#3, 1, 1#3, 1, 7#7, 13, 2#7, 13, 2#7, 13, 3#7, 13, 3#5, 3, 5" />
-  <property name="POIMarkerStart" value="8, 1, 7#3, 1, 2#28, 1, 36#10, 1, 27#8, 1, 33#22, 1, 33#13, 1, 36#10, 7, 21#36, 1, 8#34, 0, -2#1, 0, -2#34, 0, -3#1, 0, -3#11, 7, 15" />
-  <property name="POIMarkerGroup" value="atm,barrier,billboard,delivery,sandbags1,sandbags2,cart,spikes,delivtruck,drive1,drive2,drive3,drive4,new" />
-  <property name="POIMarkerTags" value="#########countrytown#countrytown#rural#rural#" />
-  <property name="POIMarkerType" value="PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn" />
-  <property name="POIMarkerPartToSpawn" value="part_zztong_atm_01,part_zztong_barrier3,part_zztong_billboard_kztv,part_zztong_delivery_04,part_zztong_sandbags3,part_zztong_sandbags3,part_zztong_shopping_cart_01,part_zztong_spikes_wood3,part_zztong_delivery_truck_01,part_driveway_countrytown_02,part_driveway_countrytown_02,part_driveway_rural_08,part_driveway_rural_08,part_greeble_rooftop_01" />
-  <property name="POIMarkerPartRotations" value="1,0,2,0,1,1,0,0,0,2,2,2,2,0" />
-  <property name="POIMarkerPartSpawnChance" value="0.2,0.3,0.3,0.5,0.5,0.5,0.1,0.2,0.2,1,1,1,1,0.8" />
-  <property name="Tags" value="countrytown, rural, nodiagonal" />
+  <property name="POIMarkerSize" value="1, 2, 1#3, 1, 1#13, 15, 6#2, 1, 1#3, 1, 1#3, 1, 1#1, 1, 1#3, 1, 1#3, 1, 7#5, 13, 2#5, 13, 2#5, 3, 5" />
+  <property name="POIMarkerStart" value="8, 1, 7#3, 1, 2#28, 1, 36#10, 1, 27#8, 1, 33#22, 1, 33#13, 1, 36#10, 7, 21#36, 1, 8#35, 0, -2#2, 0, -2#11, 7, 15" />
+  <property name="POIMarkerGroup" value="atm,barrier,billboard,delivery,sandbags1,sandbags2,cart,spikes,delivtruck,driveway1,driveway2,new" />
+  <property name="POIMarkerTags" value="###########" />
+  <property name="POIMarkerType" value="PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn" />
+  <property name="POIMarkerPartToSpawn" value="part_zztong_atm_01,part_zztong_barrier3,part_zztong_billboard_kztv,part_zztong_delivery_04,part_zztong_sandbags3,part_zztong_sandbags3,part_zztong_shopping_cart_01,part_zztong_spikes_wood3,part_zztong_delivery_truck_01,part_zztong_driveway_gateway_05,part_zztong_driveway_gateway_05,part_greeble_rooftop_01" />
+  <property name="POIMarkerPartRotations" value="1,0,2,0,1,1,0,0,0,2,2,0" />
+  <property name="POIMarkerPartSpawnChance" value="0.2,0.3,0.3,0.5,0.5,0.5,0.1,0.2,0.2,1,1,0.8" />
+  <property name="Tags" value="gateway" />
   <property name="DuplicateRepeatDistance" value="2000" />
   <property name="QuestTags" value="clear, fetch, infested" />
   <property name="Zoning" value="none" />

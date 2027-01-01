@@ -11,7 +11,7 @@
   <property name="RotationToFaceNorth" value="2" />
   <property name="Zoning" value="none" />
   <property name="YOffset" value="-3" />
-  <property name="Tags" value="countryresidential, residential, rural" />
+  <property name="Tags" value="residential" />
   <property name="POIMarkerSize" value="5, 13, 3#5, 13, 5#5, 13, 1" />
   <property name="POIMarkerStart" value="18, 2, -3#18, 2, -5#18, 2, -1" />
   <property name="POIMarkerGroup" value="driveway,driveway,driveway" />

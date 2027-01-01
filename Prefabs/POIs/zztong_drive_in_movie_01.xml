@@ -21,7 +21,7 @@
   <property name="SleeperVolumeFlags" value="0,4,0,0,0" />
   <property name="SleeperVolumeGroupId" value="0,0,0,0,0" />
   <property name="ShowQuestClearCount" value="1" />
-  <property name="Tags" value="countrytown, gateway, nodiagonal" />
+  <property name="Tags" value="gateway" />
   <property name="POIMarkerSize" value="6, 13, 2#5, 5, 11#5, 1, 5#4, 13, 2" />
   <property name="POIMarkerStart" value="53, 3, -2#3, 4, 43#23, 4, 12#54, 3, -2" />
   <property name="POIMarkerGroup" value="driveway,camper,campsite,driveway" />

@@ -12,7 +12,7 @@
   <property name="Zoning" value="none" />
   <property name="YOffset" value="-1" />
   <property name="PrefabSize" value="60, 16, 60" />
-  <property name="Tags" value="rural, gateway" />
+  <property name="Tags" value="rural" />
   <property name="POIMarkerSize" value="7, 13, 3#5, 5, 11#1, 2, 8#1, 1, 4#3, 3, 3#7, 13, 2" />
   <property name="POIMarkerStart" value="19, 0, -3#20, 1, 12#40, 1, 8#53, 1, 21#56, 1, 21#19, 0, -2" />
   <property name="POIMarkerGroup" value="driveway,trailer,firewood,spikes,electric,driveway" />

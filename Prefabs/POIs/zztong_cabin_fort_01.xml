@@ -19,16 +19,16 @@
   <property name="SleeperVolumeFlags" value="0,0,0,0" />
   <property name="YOffset" value="-3" />
   <property name="EditorGroups" value="Wilderness" />
-  <property name="Tags" value="rural, gateway" />
+  <property name="Tags" value="wilderness" />
   <property name="DuplicateRepeatDistance" value="2000" />
-  <property name="POIMarkerSize" value="1, 4, 5#7, 13, 2#7, 13, 3" />
-  <property name="POIMarkerStart" value="12, 3, 23#17, 2, 42#17, 2, 42" />
-  <property name="POIMarkerGroup" value="gas,driveway,driveway" />
-  <property name="POIMarkerTags" value="#gateway#rural" />
-  <property name="POIMarkerType" value="PartSpawn,PartSpawn,PartSpawn" />
-  <property name="POIMarkerPartToSpawn" value="part_tank_propane_01,part_zztong_driveway_gateway_07,part_driveway_rural_12" />
-  <property name="POIMarkerPartRotations" value="3,0,0" />
-  <property name="POIMarkerPartSpawnChance" value="0.6,1,1" />
+  <property name="POIMarkerSize" value="1, 4, 5#5, 0, 5" />
+  <property name="POIMarkerStart" value="12, 3, 23#18, 3, 39" />
+  <property name="POIMarkerGroup" value="gas,new" />
+  <property name="POIMarkerTags" value="#" />
+  <property name="POIMarkerType" value="PartSpawn,RoadExit" />
+  <property name="POIMarkerPartToSpawn" value="part_tank_propane_01," />
+  <property name="POIMarkerPartRotations" value="3,0" />
+  <property name="POIMarkerPartSpawnChance" value="0.6,1" />
   <property name="PrefabSize" value="42, 15, 42" />
   <property name="SleeperVolumeTriggeredBy" value=" # # # " />
   <property name="AllowDecorations" value="True" />

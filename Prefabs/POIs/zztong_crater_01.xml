@@ -10,7 +10,7 @@
   <property name="PrefabSize" value="25, 11, 25" />
   <property name="RotationToFaceNorth" value="2" />
   <property name="Zoning" value="none" />
-  <property name="Tags" value="countryresidential, industrial, residential, rural" />
+  <property name="Tags" value="rural" />
   <property name="DuplicateRepeatDistance" value="2000" />
   <property name="YOffset" value="-10" />
   <property class="Stats">

@@ -19,7 +19,7 @@
   <property name="SleeperVolumeFlags" value="0,0,0,0,4,0" />
   <property name="SleeperVolumeGroupId" value="0,0,0,0,0,0" />
   <property name="ShowQuestClearCount" value="1" />
-  <property name="Tags" value="countrytown, commercial, diagonal" />
+  <property name="Tags" value="countrytown, diagonal" />
   <property name="POIMarkerSize" value="5, 13, 2#2, 1, 2#2, 2, 2" />
   <property name="POIMarkerStart" value="5, 2, -2#4, 3, 18#22, 8, 16" />
   <property name="POIMarkerGroup" value="driveway,vultures,delivery" />

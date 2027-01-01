@@ -18,7 +18,7 @@
   <property name="SleeperIsLootVolume" value="False" />
   <property name="SleeperIsQuestExclude" value="False" />
   <property name="SleeperVolumeFlags" value="0" />
-  <property name="Tags" value="countrytown, industrial, bartertown, nodiagonal" />
+  <property name="Tags" value="industrial, bartertown" />
   <property name="SleeperVolumeTriggeredBy" value=" " />
   <property name="AllowDecorations" value="True" />
   <property class="Stats">

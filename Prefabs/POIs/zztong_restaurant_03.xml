@@ -10,7 +10,7 @@
   <property name="PrefabSize" value="42, 14, 42" />
   <property name="RotationToFaceNorth" value="2" />
   <property name="EditorGroups" value="commercial" />
-  <property name="Tags" value="countrytown, commercial, nodiagonal" />
+  <property name="Tags" value="gateway" />
   <property name="QuestTags" value="clear, fetch, infested" />
   <property name="Zoning" value="none" />
   <property name="SleeperVolumeSize" value="23, 3, 5#7, 3, 14#3, 9, 8#3, 4, 4#12, 4, 8#5, 4, 6#5, 4, 7#21, 5, 17" />
@@ -21,23 +21,23 @@
   <property name="SleeperIsQuestExclude" value="False,False,False,False,False,False,False,False" />
   <property name="SleeperVolumeFlags" value="0,0,0,0,0,0,0,0" />
   <property name="SleeperVolumeTriggeredBy" value=" # # # # # # # " />
-  <property name="POIMarkerSize" value="36, 13, 2#4, 2, 4#4, 2, 4#5, 5, 8#2, 11, 5#6, 1, 1#5, 1, 5#2, 2, 2#1, 1, 16#1, 1, 3" />
-  <property name="POIMarkerStart" value="6, 0, -2#24, 11, 16#16, 11, 16#0, 1, 27#1, 1, 1#35, 1, 10#17, 11, 11#12, 1, 30#1, 1, 9#34, 1, 23" />
-  <property name="POIMarkerGroup" value="driveway,hvac1,hvac2,trailer,utility,barrier,camp,delivery,beam,sandbags" />
-  <property name="POIMarkerTags" value="countrytown#########" />
-  <property name="POIMarkerType" value="PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn" />
-  <property name="POIMarkerPartToSpawn" value="part_driveway_countrytown_22,part_greeble_rooftop_03,part_greeble_rooftop_03,part_shipping_container_04,part_utility_pole_large,part_zztong_barrier6_yellow,part_zztong_campsite_01,part_zztong_delivery_02,part_zztong_ibeam16,part_zztong_sandbags3" />
-  <property name="POIMarkerPartRotations" value="2,0,0,2,1,0,0,2,1,0" />
-  <property name="POIMarkerPartSpawnChance" value="1,0.5,0.5,0.5,0.5,0.2,0.2,0.5,0.2,0.2" />
+  <property name="POIMarkerSize" value="7, 13, 2#4, 2, 4#4, 2, 4#5, 5, 8#2, 11, 5#6, 1, 1#5, 1, 5#2, 2, 2#1, 1, 16#1, 1, 3#7, 13, 2" />
+  <property name="POIMarkerStart" value="4, 0, -2#24, 11, 16#16, 11, 16#0, 1, 27#1, 1, 1#35, 1, 10#17, 11, 11#12, 1, 30#1, 1, 9#34, 1, 23#35, 0, -2" />
+  <property name="POIMarkerGroup" value="driveway1,hvac1,hvac2,trailer,utility,barrier,camp,delivery,beam,sandbags,driveway2" />
+  <property name="POIMarkerTags" value="##########" />
+  <property name="POIMarkerType" value="PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn,PartSpawn" />
+  <property name="POIMarkerPartToSpawn" value="part_zztong_driveway_gateway_07,part_greeble_rooftop_03,part_greeble_rooftop_03,part_shipping_container_04,part_utility_pole_large,part_zztong_barrier6_yellow,part_zztong_campsite_01,part_zztong_delivery_02,part_zztong_ibeam16,part_zztong_sandbags3,part_zztong_driveway_gateway_07" />
+  <property name="POIMarkerPartRotations" value="2,0,0,2,1,0,0,2,1,0,2" />
+  <property name="POIMarkerPartSpawnChance" value="1,0.5,0.5,0.5,0.5,0.2,0.2,0.5,0.2,0.2,1" />
   <property name="YOffset" value="-1" />
   <property name="AllowDecorations" value="True" />
   <property class="Stats">
     <property name="LightsVolume" value="4266.807" />
-    <property name="TotalVertices" value="367569" />
-    <property name="TotalTriangles" value="143233" />
+    <property name="TotalVertices" value="367533" />
+    <property name="TotalTriangles" value="143227" />
     <property class="BlockEntities">
-      <property name="Vertices" value="331194" />
-      <property name="Triangles" value="119227" />
+      <property name="Vertices" value="331158" />
+      <property name="Triangles" value="119221" />
     </property>
     <property class="ChunkMeshes0">
       <property name="Vertices" value="31201" />
@@ -97,7 +97,7 @@
       <property name="0" value="19, 3, 23" />
     </property>
     <property class="challenge_cars">
-      <property name="0" value="23, 1, 3" />
+      <property name="0" value="29, 1, 5" />
     </property>
     <property class="challenge_leather">
       <property name="0" value="30, 1, 25" />
