@@ -11,7 +11,7 @@
   <property name="Zoning" value="none" />
   <property name="YOffset" value="-5" />
   <property name="PrefabSize" value="25, 7, 25" />
-  <property name="Tags" value="rural, gateway" />
+  <property name="Tags" value="rural" />
   <property name="SleeperVolumeSize" value="21, 3, 23" />
   <property name="SleeperVolumeStart" value="2, 5, 1" />
   <property name="SleeperVolumeGroupId" value="0" />

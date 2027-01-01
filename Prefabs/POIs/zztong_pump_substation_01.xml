@@ -20,7 +20,7 @@
   <property name="SleeperVolumeTriggeredBy" value=" " />
   <property name="YOffset" value="-5" />
   <property name="EditorGroups" value="industrial" />
-  <property name="Tags" value="industrial, rural, gateway, bartertown" />
+  <property name="Tags" value="industrial, rural, bartertown" />
   <property name="POIMarkerSize" value="3, 13, 2" />
   <property name="POIMarkerStart" value="7, 4, -2" />
   <property name="POIMarkerGroup" value="drive" />

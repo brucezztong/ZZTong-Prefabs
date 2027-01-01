@@ -26,7 +26,7 @@
   <property name="POIMarkerPartToSpawn" value="part_zztong_driveway_gateway_03" />
   <property name="POIMarkerPartRotations" value="2" />
   <property name="POIMarkerPartSpawnChance" value="1" />
-  <property name="Tags" value="industrial, rural, gateway, bartertown" />
+  <property name="Tags" value="industrial, rural, bartertown" />
   <property name="Zoning" value="none" />
   <property name="YOffset" value="-3" />
   <property name="AllowDecorations" value="True" />

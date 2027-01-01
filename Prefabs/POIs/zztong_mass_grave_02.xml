@@ -10,7 +10,7 @@
   <property name="RotationToFaceNorth" value="2" />
   <property name="Zoning" value="none" />
   <property name="EditorGroups" value="rural" />
-  <property name="Tags" value="rural, gateway" />
+  <property name="Tags" value="rural" />
   <property name="PrefabSize" value="25, 5, 25" />
   <property name="SleeperVolumeSize" value="15, 3, 19" />
   <property name="SleeperVolumeStart" value="5, 4, 3" />

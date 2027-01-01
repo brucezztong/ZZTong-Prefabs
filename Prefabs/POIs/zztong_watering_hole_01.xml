@@ -21,7 +21,7 @@
   <property name="SleeperVolumeFlags" value="0" />
   <property name="SleeperVolumeTriggeredBy" value=" " />
   <property name="EditorGroups" value="rural" />
-  <property name="Tags" value="rural, gateway, bartertown" />
+  <property name="Tags" value="rural, bartertown" />
   <property name="POIMarkerSize" value="5, 13, 2#1, 1, 1#5, 13, 1#5, 13, 3" />
   <property name="POIMarkerStart" value="12, 2, -2#6, 3, 23#12, 2, -1#12, 2, -3" />
   <property name="POIMarkerGroup" value="driveway,stump,driveway,new" />

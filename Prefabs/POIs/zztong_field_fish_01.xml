@@ -11,7 +11,7 @@
   <property name="Zoning" value="none" />
   <property name="SleeperVolumeSize" value="16, 4, 11" />
   <property name="PrefabSize" value="25, 22, 25" />
-  <property name="Tags" value="rural, gateway" />
+  <property name="Tags" value="rural" />
   <property name="SleeperVolumeStart" value="5, 3, 8" />
   <property name="SleeperVolumeGroupId" value="0" />
   <property name="SleeperVolumeGroup" value="GroupGenericZombie,2,3" />

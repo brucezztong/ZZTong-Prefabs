@@ -19,7 +19,7 @@
   <property name="SleeperIsQuestExclude" value="False" />
   <property name="SleeperVolumeFlags" value="0" />
   <property name="YOffset" value="-4" />
-  <property name="Tags" value="rural, gateway" />
+  <property name="Tags" value="rural" />
   <property name="POIMarkerSize" value="11, 2, 5" />
   <property name="POIMarkerStart" value="3, 4, 2" />
   <property name="POIMarkerGroup" value="shipment" />
